@@ -2,23 +2,28 @@
 Libraries/
 Production/
 EasyEDA_Lib/
+EASYEDA_MODELS/
 
 
 # Lock files and autosaves
 ~*.lck
 _autosave-*.kicad_pcb
-
+*-save.kicad_pcb
+*-save.kicad_sch
+\#auto_saved_files#
+_autosave-*
 
 # Backup and temp files
 *.bak
 *.tmp
 *.swp
 *.~*
+*-backups/
 
 # KiCad user and cache files
 *.kicad_prl
 fp-info-cache
-sym-lib-table
+
 
 # Project-specific local changes
 *.kicad_pro
