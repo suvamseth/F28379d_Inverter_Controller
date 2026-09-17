@@ -2,4 +2,6 @@
   (version 7)
   (lib (name "EasyEDA_Lib")(type "EasyEDA (JLCEDA) Pro")(uri "${KIPRJMOD}/EasyEDA_Lib/EasyEDA_Lib.elibz")(options "")(descr ""))
   (lib (name "New_Library")(type "KiCad")(uri "${KIPRJMOD}/Libraries/New_Library.kicad_sym")(options "")(descr ""))
+  (lib (name "LAUNCHXL-F28379D")(type "KiCad")(uri "${KIPRJMOD}/Libraries/LAUNCHXL_F28379D/LAUNCHXL-F28379D.kicad_sym")(options "")(descr ""))
+  (lib (name "MAX3096ESE_")(type "KiCad")(uri "${KIPRJMOD}/Libraries/MAX3096ESE_/MAX3096ESE_.kicad_sym")(options "")(descr ""))
 )
