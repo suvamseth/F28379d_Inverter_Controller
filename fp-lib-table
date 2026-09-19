@@ -3,4 +3,5 @@
   (lib (name "EasyEDA_Lib")(type "EasyEDA / JLCEDA Pro")(uri "${KIPRJMOD}/EasyEDA_Lib/EasyEDA_Lib.elibz")(options "")(descr ""))
   (lib (name "Library")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Library.pretty")(options "")(descr ""))
   (lib (name "LAUNCHXL_F28379D")(type "KiCad")(uri "${KIPRJMOD}/Libraries/LAUNCHXL_F28379D")(options "")(descr ""))
+  (lib (name "BSS138")(type "KiCad")(uri "${KIPRJMOD}/Libraries/BSS138")(options "")(descr ""))
 )
