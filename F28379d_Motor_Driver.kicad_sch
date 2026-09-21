@@ -3850,9 +3850,29 @@
 			(embedded_fonts no)
 		)
 	)
+	(no_connect
+		(at 193.04 140.97)
+		(uuid "13d1a7e6-08b1-4c77-a1fc-1421183fb23b")
+	)
+	(no_connect
+		(at 193.04 146.05)
+		(uuid "44c4d9b4-8933-4b6c-82b8-def43be8293b")
+	)
+	(no_connect
+		(at 193.04 138.43)
+		(uuid "7f9fde7b-6b4f-4004-87f6-782d2aa56f69")
+	)
+	(no_connect
+		(at 193.04 143.51)
+		(uuid "c6294939-b898-4e06-af17-d7253f168b65")
+	)
+	(no_connect
+		(at 193.04 148.59)
+		(uuid "f3458e7b-7ad4-4185-899f-a56fc7402466")
+	)
 	(wire
 		(pts
-			(xy 92.71 139.7) (xy 92.71 142.24)
+			(xy 102.87 148.59) (xy 102.87 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3862,7 +3882,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 132.08) (xy 92.71 132.08)
+			(xy 92.71 140.97) (xy 102.87 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3872,7 +3892,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 137.16) (xy 92.71 137.16)
+			(xy 92.71 146.05) (xy 102.87 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3882,7 +3902,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 129.54) (xy 92.71 129.54)
+			(xy 92.71 138.43) (xy 102.87 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3892,7 +3912,7 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 134.62) (xy 92.71 134.62)
+			(xy 92.71 143.51) (xy 102.87 143.51)
 		)
 		(stroke
 			(width 0)
@@ -3902,7 +3922,7 @@
 	)
 	(symbol
 		(lib_id "LAUNCHXL-F28379D:LAUNCHXL-F28379D_custom")
-		(at 97.79 69.85 0)
+		(at 107.95 78.74 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3911,7 +3931,7 @@
 		(fields_autoplaced yes)
 		(uuid "38deced5-a53b-4de8-9f60-abdf6161701e")
 		(property "Reference" "U1"
-			(at 139.065 39.37 0)
+			(at 149.225 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3919,7 +3939,7 @@
 			)
 		)
 		(property "Value" "LAUNCHXL-F28379D_custom"
-			(at 139.065 41.91 0)
+			(at 149.225 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3927,7 +3947,7 @@
 			)
 		)
 		(property "Footprint" "LAUNCHXL-F28379D:MOD_LAUNCHXL-F28379D"
-			(at 138.176 27.432 0)
+			(at 148.336 36.322 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3937,7 +3957,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 101.6 62.23 0)
+			(at 111.76 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3946,7 +3966,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 101.6 62.23 0)
+			(at 111.76 71.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3955,7 +3975,7 @@
 			)
 		)
 		(property "PARTREV" "2.0"
-			(at 149.86 32.258 0)
+			(at 160.02 41.148 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3965,7 +3985,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendations"
-			(at 138.176 30.226 0)
+			(at 148.336 39.116 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3975,7 +3995,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Texas Instruments"
-			(at 139.446 32.258 0)
+			(at 149.606 41.148 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4556,7 +4576,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 92.71 142.24 0)
+		(at 102.87 151.13 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4565,7 +4585,7 @@
 		(fields_autoplaced yes)
 		(uuid "8b9ef336-6444-4177-9b32-686e6a5764ce")
 		(property "Reference" "#PWR01"
-			(at 92.71 148.59 0)
+			(at 102.87 157.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4574,7 +4594,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 92.71 147.32 0)
+			(at 102.87 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4582,7 +4602,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 92.71 142.24 0)
+			(at 102.87 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4591,7 +4611,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 92.71 142.24 0)
+			(at 102.87 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4600,7 +4620,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 92.71 142.24 0)
+			(at 102.87 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4621,7 +4641,48 @@
 		)
 	)
 	(sheet
-		(at 46.99 125.73)
+		(at 17.78 46.99)
+		(size 41.91 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "001bc5d0-6338-4234-800f-225a8ffe9399")
+		(property "Sheetname" "Current Sensing"
+			(at 19.05 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LEM_LA_55P_Current_Sensing.kicad_sch"
+			(at 17.78 67.8946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 64.77 134.62)
 		(size 27.94 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4636,7 +4697,7 @@
 		)
 		(uuid "0d8ed8f3-a990-41aa-afeb-1f68a32360ed")
 		(property "Sheetname" "RS422 Reciever"
-			(at 48.26 128.27 0)
+			(at 66.04 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4645,7 +4706,7 @@
 			)
 		)
 		(property "Sheetfile" "RS422_reciever.kicad_sch"
-			(at 46.99 140.97 0)
+			(at 64.77 149.86 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4654,7 +4715,7 @@
 			)
 		)
 		(pin "ENC_A" output
-			(at 74.93 129.54 0)
+			(at 92.71 138.43 0)
 			(uuid "23d28aef-3c30-4b4b-8277-4a867328ddd6")
 			(effects
 				(font
@@ -4664,7 +4725,7 @@
 			)
 		)
 		(pin "ENC_B" output
-			(at 74.93 132.08 0)
+			(at 92.71 140.97 0)
 			(uuid "e336ee90-24a6-40bf-9b08-7a67169fdba4")
 			(effects
 				(font
@@ -4674,7 +4735,7 @@
 			)
 		)
 		(pin "ENC_Z" output
-			(at 74.93 134.62 0)
+			(at 92.71 143.51 0)
 			(uuid "8830c979-6b4d-4bc0-90fd-dd3d87050d38")
 			(effects
 				(font
@@ -4684,7 +4745,7 @@
 			)
 		)
 		(pin "5V" passive
-			(at 74.93 137.16 0)
+			(at 92.71 146.05 0)
 			(uuid "94746599-2f37-4498-bc47-8907a7f0e933")
 			(effects
 				(font
@@ -4703,7 +4764,7 @@
 	)
 	(sheet
 		(at 17.78 17.78)
-		(size 33.02 20.32)
+		(size 41.91 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)

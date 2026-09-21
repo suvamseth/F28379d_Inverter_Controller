@@ -5095,7 +5095,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 182.88 69.85 0)
 			(effects
 				(font
@@ -6197,7 +6197,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 171.45 69.85 0)
 			(effects
 				(font
@@ -6406,7 +6406,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 142.24 55.88 0)
 			(effects
 				(font
@@ -6641,7 +6641,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND1"
+		(property "Value" "GND"
 			(at 90.17 100.33 0)
 			(effects
 				(font
