@@ -1016,6 +1016,205 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "EasyEDA_Lib:A0505S-2WR3_C20198315"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "PS"
+				(at -1.778 -9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "~"
+				(at 1.016 -12.446 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "EasyEDA_Lib:PWRM-TH_L19.7-W7.1-P2.54_A0505S-2WR3"
+				(at 0 9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/A0505S-2WR3/21523511.html"
+				(at 0 9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type:Plastic encapsulated type Number of Outputs:2 Output Power:2W Voltage - Supply:5V Voltage - Supply:5V Conversion Efficiency:85% Conversion Efficiency:85% Output Voltage:±5V Output Voltage:±5V Output Current(Max):200mA Output Current(Max):200mA Isolat"
+				(at 0 9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "A0505S-2WR3"
+				(at 0.762 9.144 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "HI-LINK(海凌科)"
+				(at 0 9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C20198315"
+				(at 0.762 9.144 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0.762 9.144 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "物联网通信、传感和电源模组及解决方案"
+				(at 0 9.398 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "A0505S-2WR3_C20198315_1_0"
+				(rectangle
+					(start -6.35 7.62)
+					(end 6.35 -7.62)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at -8.89 5.08 0)
+					(length 2.54)
+					(name "+VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -5.08 0)
+					(length 2.54)
+					(name "-VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 8.89 3.81 180)
+					(length 2.54)
+					(name "+VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 8.89 0 180)
+					(length 2.54)
+					(name "COM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 8.89 -3.81 180)
+					(length 2.54)
+					(name "-VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "EasyEDA_Lib:HB9500-9.5-3P"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1179,6 +1378,188 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "EasyEDA_Lib:HLK-B0505S-2WR3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "PS2"
+				(at -1.778 -7.874 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "~"
+				(at -1.778 -9.144 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "EasyEDA_Lib:PWRM-TH_B0505S-2WR3"
+				(at 0.508 8.128 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220602/C3ED34A581DB4C38364111614F9B4E1D.pdf"
+				(at 0.508 8.128 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "HLK-B0505S-2WR3"
+				(at 0.508 8.128 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "HI-LINK(海凌科)"
+				(at 0.508 8.128 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C3029152"
+				(at 0.508 8.128 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0.508 8.128 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "B0505S-2WR3"
+				(at 0.508 8.128 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "HLK-B0505S-2WR3_1_0"
+				(rectangle
+					(start -6.35 6.35)
+					(end 6.35 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin power_in line
+					(at -8.89 1.27 0)
+					(length 2.54)
+					(name "+VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -8.89 -1.27 0)
+					(length 2.54)
+					(name "-VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 8.89 3.81 180)
+					(length 2.54)
+					(name "+VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 8.89 -3.81 180)
+					(length 2.54)
+					(name "-VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1881,6 +2262,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+5VP"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5VP"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5VP\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5VP_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5VP_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:-15V"
 			(power)
 			(pin_numbers
@@ -1967,6 +2473,107 @@
 				)
 			)
 			(symbol "-15V_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy 0.762 1.27) (xy 0 2.54) (xy -0.762 1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:-5VA"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "-5VA"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"-5VA\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "-5VA_0_0"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "-5VA_0_1"
 				(polyline
 					(pts
 						(xy 0 0) (xy 0 1.27) (xy 0.762 1.27) (xy 0 2.54) (xy -0.762 1.27) (xy 0 1.27)
@@ -2184,6 +2791,107 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GND2"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND2"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND2\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND2_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND2_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:PWR_FLAG"
 			(power)
 			(pin_numbers
@@ -2323,8 +3031,8 @@
 		(uuid b48b0762-7a3a-4f57-9ab7-5fb32f824448)
 	)
 	(rectangle
-		(start 162.56 36.83)
-		(end 212.09 74.93)
+		(start 161.29 36.83)
+		(end 243.84 74.93)
 		(stroke
 			(width 0)
 			(type default)
@@ -2333,6 +3041,18 @@
 			(type none)
 		)
 		(uuid c6cff77a-382e-4941-b9e4-490639a8f490)
+	)
+	(rectangle
+		(start 161.29 81.28)
+		(end 237.49 105.41)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid de818e70-6303-4e29-be5f-f1c923bec3ad)
 	)
 	(text "3.3V Regulated Power Supply"
 		(exclude_from_sim no)
@@ -2354,6 +3074,16 @@
 		)
 		(uuid "74445da5-4d30-4c23-bc15-0cb8e27aa7eb")
 	)
+	(text "5V Regulated Power Supply_isolated\n"
+		(exclude_from_sim no)
+		(at 180.34 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "89ab7a13-66f3-4e2e-945e-2cbe3cef41b8")
+	)
 	(text "Power LED Indicators"
 		(exclude_from_sim no)
 		(at 172.72 34.29 0)
@@ -2364,9 +3094,9 @@
 		)
 		(uuid "a044e5da-ca2c-41db-b6f6-5dc5aed7069a")
 	)
-	(text "5V Regulated Power Supply"
+	(text "5V Regulated Power Supply_common ground\n"
 		(exclude_from_sim no)
-		(at 99.06 80.01 0)
+		(at 107.95 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2542,6 +3272,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 92.71) (xy 172.72 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06252402-ce2e-409c-ac94-ba0d4f6f0ae6")
+	)
+	(wire
+		(pts
 			(xy 171.45 48.26) (xy 171.45 45.72)
 		)
 		(stroke
@@ -2562,6 +3302,16 @@
 	)
 	(wire
 		(pts
+			(xy 166.37 95.25) (xy 172.72 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bd661ba-688b-4384-8ba2-5730edd9e1ab")
+	)
+	(wire
+		(pts
 			(xy 105.41 57.15) (xy 105.41 58.42)
 		)
 		(stroke
@@ -2569,6 +3319,16 @@
 			(type default)
 		)
 		(uuid "1bea49f9-2252-40a5-bf51-f3d4489dc789")
+	)
+	(wire
+		(pts
+			(xy 190.5 97.79) (xy 193.04 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e911dad-02f3-4166-9136-6870e98324b7")
 	)
 	(wire
 		(pts
@@ -2662,6 +3422,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 90.17) (xy 229.87 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "409eae91-00dc-4aa9-8b00-fb272b36f253")
+	)
+	(wire
+		(pts
 			(xy 119.38 49.53) (xy 119.38 50.8)
 		)
 		(stroke
@@ -2669,6 +3439,16 @@
 			(type default)
 		)
 		(uuid "4528c6e0-12a3-462d-b291-dc4a36dd479e")
+	)
+	(wire
+		(pts
+			(xy 203.2 99.06) (xy 209.55 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46a21151-b2d9-4957-91ea-1d9ba1a6e212")
 	)
 	(wire
 		(pts
@@ -2722,6 +3502,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 90.17) (xy 193.04 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "575dde0a-6103-4d05-a1cf-6c12ead6406d")
+	)
+	(wire
+		(pts
 			(xy 182.88 58.42) (xy 182.88 57.15)
 		)
 		(stroke
@@ -2752,7 +3542,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 53.34) (xy 205.74 55.88)
+			(xy 238.76 53.34) (xy 238.76 55.88)
 		)
 		(stroke
 			(width 0)
@@ -2909,6 +3699,16 @@
 			(type default)
 		)
 		(uuid "a06c9db0-a5cd-490f-9f57-20ef44a268a0")
+	)
+	(wire
+		(pts
+			(xy 203.2 88.9) (xy 209.55 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5832f6e-8a88-4e50-bb20-7901886976ee")
 	)
 	(wire
 		(pts
@@ -3082,6 +3882,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 97.79) (xy 229.87 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d347c856-b82d-472d-8cd5-464466d7510a")
+	)
+	(wire
+		(pts
 			(xy 132.08 57.15) (xy 127 57.15)
 		)
 		(stroke
@@ -3152,6 +3962,26 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 46.99) (xy 228.6 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec2c2206-3121-4d05-9a63-986a88880402")
+	)
+	(wire
+		(pts
+			(xy 228.6 58.42) (xy 228.6 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec7adbaf-8793-4c9d-a42f-47df243b9541")
+	)
+	(wire
+		(pts
 			(xy 100.33 120.65) (xy 107.95 120.65)
 		)
 		(stroke
@@ -3182,6 +4012,16 @@
 	)
 	(wire
 		(pts
+			(xy 207.01 53.34) (xy 207.01 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faf37b5c-53d8-4131-a5c9-c3e491c29c0e")
+	)
+	(wire
+		(pts
 			(xy 110.49 64.77) (xy 105.41 64.77)
 		)
 		(stroke
@@ -3189,6 +4029,16 @@
 			(type default)
 		)
 		(uuid "fe36b988-74bd-43fe-9d12-701c9ed7d35a")
+	)
+	(wire
+		(pts
+			(xy 218.44 53.34) (xy 218.44 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fefdd4aa-938d-47d3-bcee-fa00c1920cff")
 	)
 	(symbol
 		(lib_id "power:-15V")
@@ -3256,6 +4106,177 @@
 		)
 	)
 	(symbol
+		(lib_id "EasyEDA_Lib:27-21/GHC-YR2T1/3C")
+		(at 228.6 52.07 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "07182544-9245-4289-a260-b40e8ac02e34")
+		(property "Reference" "LED17"
+			(at 226.06 54.61 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "~"
+			(at 222.25 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:LED-SMD_L1.7-W0.6-R-RD_GREEN"
+			(at 228.6 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.everlighteurope.com/custom/files/datasheets/DSE-0017443.pdf"
+			(at 228.6 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Lamp Holder Type:- Illumination Color:Green Voltage - Forward(Vf):3.3V Voltage - Forward(Vf):3.3V Power(Watts):- Forward Current:20mA Wavelength - Dominant:528nm Wavelength - Dominant:528nm Peak Wavelength:518nm Diode Configuration:Discrete Diode Lens Col"
+			(at 228.6 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "27-21/GHC-YR2T1/3C"
+			(at 228.6 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "EVERLIGHT(亿光)"
+			(at 228.6 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C131197"
+			(at 228.6 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 228.6 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "da063fd3-b6ea-4720-aa6c-5129ca182bf2")
+		)
+		(pin "2"
+			(uuid "47205c23-4a96-4c65-bf54-9a1413249c89")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "LED17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5VP")
+		(at 229.87 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07bd5505-c831-46aa-a6d4-d7301a39d1b2")
+		(property "Reference" "#PWR0110"
+			(at 229.87 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V_3PH"
+			(at 229.87 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5VP\""
+			(at 229.87 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c1ec6b5d-2bf4-4b79-9a5d-315893d72306")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+15V")
 		(at 142.24 49.53 0)
 		(unit 1)
@@ -3315,6 +4336,72 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
 					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5VP")
+		(at 207.01 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0cb9bbc4-e594-40f5-8fd6-0398310cb7f9")
+		(property "Reference" "#PWR0106"
+			(at 207.01 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V_DCBUS"
+			(at 207.01 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.01 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5VP\""
+			(at 207.01 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6c5026c6-68d5-4481-9e0e-e4fbea040834")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -3391,7 +4478,7 @@
 	)
 	(symbol
 		(lib_id "EasyEDA_Lib:27-21/GHC-YR2T1/3C")
-		(at 205.74 60.96 270)
+		(at 238.76 60.96 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3399,7 +4486,7 @@
 		(dnp no)
 		(uuid "0d85f634-4f8b-448f-83be-5b291ea88675")
 		(property "Reference" "LED5"
-			(at 200.66 63.5 90)
+			(at 233.68 63.5 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3408,7 +4495,7 @@
 			)
 		)
 		(property "Value" "~"
-			(at 212.09 62.23 0)
+			(at 245.11 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3417,7 +4504,7 @@
 			)
 		)
 		(property "Footprint" "EasyEDA_Lib:LED-SMD_L1.7-W0.6-R-RD_GREEN"
-			(at 205.74 60.96 0)
+			(at 238.76 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3426,7 +4513,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.everlighteurope.com/custom/files/datasheets/DSE-0017443.pdf"
-			(at 205.74 60.96 0)
+			(at 238.76 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3435,7 +4522,7 @@
 			)
 		)
 		(property "Description" "Lamp Holder Type:- Illumination Color:Green Voltage - Forward(Vf):3.3V Voltage - Forward(Vf):3.3V Power(Watts):- Forward Current:20mA Wavelength - Dominant:528nm Wavelength - Dominant:528nm Peak Wavelength:518nm Diode Configuration:Discrete Diode Lens Col"
-			(at 205.74 60.96 0)
+			(at 238.76 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3444,7 +4531,7 @@
 			)
 		)
 		(property "Manufacturer Part" "27-21/GHC-YR2T1/3C"
-			(at 205.74 60.96 0)
+			(at 238.76 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3453,7 +4540,7 @@
 			)
 		)
 		(property "Manufacturer" "EVERLIGHT(亿光)"
-			(at 205.74 60.96 0)
+			(at 238.76 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3462,7 +4549,7 @@
 			)
 		)
 		(property "Supplier Part" "C131197"
-			(at 205.74 60.96 0)
+			(at 238.76 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3471,7 +4558,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 205.74 60.96 0)
+			(at 238.76 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4017,7 +5104,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 205.74 45.72 0)
+		(at 238.76 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4025,7 +5112,7 @@
 		(dnp no)
 		(uuid "2039409a-612f-4c1c-82e5-3410a3582094")
 		(property "Reference" "#PWR036"
-			(at 205.74 49.53 0)
+			(at 238.76 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4034,7 +5121,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 205.74 41.91 0)
+			(at 238.76 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4042,7 +5129,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 45.72 0)
+			(at 238.76 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4051,7 +5138,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 45.72 0)
+			(at 238.76 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4060,7 +5147,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 205.74 45.72 0)
+			(at 238.76 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4075,6 +5162,71 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND1")
+		(at 228.6 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "231873f2-22fd-4f90-a632-25fd23ad44a9")
+		(property "Reference" "#PWR0196"
+			(at 228.6 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 228.6 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 228.6 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0e0dc739-0e85-451d-97fa-18ce959d0965")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0196")
 					(unit 1)
 				)
 			)
@@ -4146,8 +5298,130 @@
 		)
 	)
 	(symbol
+		(lib_id "EasyEDA_Lib:HLK-B0505S-2WR3")
+		(at 181.61 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26d9b265-a5cf-4bb9-baa2-198087d2df4a")
+		(property "Reference" "PS2"
+			(at 179.832 101.854 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "~"
+			(at 179.832 103.124 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:PWRM-TH_B0505S-2WR3"
+			(at 182.118 85.852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20220602/C3ED34A581DB4C38364111614F9B4E1D.pdf"
+			(at 182.118 85.852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 181.61 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "HLK-B0505S-2WR3"
+			(at 182.118 85.852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "HI-LINK(海凌科)"
+			(at 182.118 85.852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C3029152"
+			(at 182.118 85.852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 182.118 85.852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "B0505S-2WR3"
+			(at 182.118 85.852 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "f6177789-93df-48ed-a536-980916af94d4")
+		)
+		(pin "1"
+			(uuid "c0280796-147f-482e-81c2-d42b582e9bdf")
+		)
+		(pin "2"
+			(uuid "9a41cffd-8923-4888-89f8-bfc81b316f8d")
+		)
+		(pin "4"
+			(uuid "e43bb3b0-be43-4a6e-84f5-e08e4a658349")
+		)
+		(instances
+			(project ""
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "PS2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
-		(at 205.74 49.53 0)
+		(at 238.76 49.53 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4155,7 +5429,7 @@
 		(dnp no)
 		(uuid "295bd468-3978-45a0-81ae-8cee2e03958d")
 		(property "Reference" "R16"
-			(at 200.66 48.26 0)
+			(at 233.68 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4164,7 +5438,7 @@
 			)
 		)
 		(property "Value" "220"
-			(at 199.39 50.8 0)
+			(at 232.41 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4173,7 +5447,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 206.756 49.784 90)
+			(at 239.776 49.784 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4182,7 +5456,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 205.74 49.53 0)
+			(at 238.76 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4191,7 +5465,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 205.74 49.53 0)
+			(at 238.76 49.53 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4314,6 +5588,138 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
 					(reference "LED2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:-5VA")
+		(at 229.87 97.79 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "358b0a94-56dd-426e-a775-0a2cac82929c")
+		(property "Reference" "#PWR0116"
+			(at 229.87 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-5V_3PH"
+			(at 229.87 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-5VA\""
+			(at 229.87 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "733d5bd9-01de-4b31-a9d6-8879670a6cc8")
+		)
+		(instances
+			(project ""
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND1")
+		(at 193.04 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a1af472-55d4-4be2-b0d8-4433ee43773c")
+		(property "Reference" "#PWR0105"
+			(at 193.04 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND1"
+			(at 193.04 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 193.04 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "219649f4-d52f-46d0-9b4d-2310f42d74b6")
+		)
+		(instances
+			(project ""
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -4866,6 +6272,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5VP")
+		(at 218.44 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5818baa9-ef70-4c09-8607-3e9e32ad5a06")
+		(property "Reference" "#PWR0113"
+			(at 218.44 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V_3PH"
+			(at 218.44 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5VP\""
+			(at 218.44 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1b3fcf6b-cfb1-4bad-978e-e25451fceceb")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L_Iron_Small")
 		(at 132.08 96.52 270)
 		(unit 1)
@@ -5290,6 +6762,75 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 228.6 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6e1cdb5f-d1dd-4943-85c3-86188e84d38f")
+		(property "Reference" "R123"
+			(at 223.52 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470"
+			(at 222.25 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.616 62.484 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 228.6 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 228.6 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "de68f62c-f2c9-4727-82f5-095e70f4ea37")
+		)
+		(pin "1"
+			(uuid "f0d065b8-821f-4fb0-a7f5-7b6a816da5e0")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "R123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Polarized_Small_US")
 		(at 105.41 53.34 0)
 		(unit 1)
@@ -5362,6 +6903,72 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND1")
+		(at 207.01 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73cfd8b7-9662-4953-ac26-007e179ecbf8")
+		(property "Reference" "#PWR0107"
+			(at 207.01 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND1"
+			(at 207.01 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 207.01 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 207.01 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 207.01 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "322ad39d-83c7-4ef8-87e4-3e6b0a04caca")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -5640,6 +7247,136 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
 					(reference "L3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 166.37 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "80c7a656-1698-49e8-93ff-c0704904afa9")
+		(property "Reference" "#PWR0103"
+			(at 166.37 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 166.37 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c9d9e863-c2f3-4be6-8eb2-289ba96b62bb")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5VP")
+		(at 193.04 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8565f347-c512-4562-8a2c-b2d904e987fc")
+		(property "Reference" "#PWR0104"
+			(at 193.04 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V_DCBUS"
+			(at 190.5 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5VP\""
+			(at 193.04 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "683e1d9c-629d-4cb2-a6ad-321050432507")
+		)
+		(instances
+			(project ""
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -6180,6 +7917,141 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 207.01 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bbc370dd-7555-4af2-9212-527c3e0f3e1b")
+		(property "Reference" "R77"
+			(at 201.93 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470"
+			(at 200.66 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.026 49.784 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 207.01 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 207.01 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "84ccfb96-3efb-435e-8bcc-9e52dafa4612")
+		)
+		(pin "1"
+			(uuid "a28e3f40-21c2-4c64-8bc1-c8090778d854")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "R77")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND1")
+		(at 218.44 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c16e96f9-2c4a-41ff-806f-c4162b942841")
+		(property "Reference" "#PWR0112"
+			(at 218.44 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND2"
+			(at 218.44 71.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
+			(at 218.44 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2244f36c-79b1-4591-b8d9-92984b17138e")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND1")
 		(at 171.45 66.04 0)
 		(unit 1)
@@ -6239,6 +8111,203 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
 					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:-5VA")
+		(at 228.6 45.72 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c345a818-b880-4f82-849a-756b1c3b7538")
+		(property "Reference" "#PWR0195"
+			(at 228.6 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "-5V_3PH"
+			(at 228.6 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"-5VA\""
+			(at 228.6 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0c1cac88-757d-4bcd-9833-655976114e26")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0195")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c367cfa3-f31d-4aa6-9271-b0d0936bf524")
+		(property "Reference" "#PWR0109"
+			(at 203.2 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.2 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 203.2 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f4da2c40-b5ec-4782-b6f9-527ac1819564")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 166.37 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3ee3081-5747-4d10-8be9-257dc2448414")
+		(property "Reference" "#PWR099"
+			(at 166.37 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 166.37 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 166.37 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fcb67830-7dd3-48ca-b596-95ef572772e7")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -6560,7 +8629,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 205.74 66.04 0)
+		(at 238.76 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6568,7 +8637,7 @@
 		(dnp no)
 		(uuid "d7eec50c-2a4d-4721-b489-9f8cf3f5afc1")
 		(property "Reference" "#PWR037"
-			(at 205.74 72.39 0)
+			(at 238.76 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6577,7 +8646,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 205.74 69.85 0)
+			(at 238.76 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6585,7 +8654,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.74 66.04 0)
+			(at 238.76 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6594,7 +8663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.74 66.04 0)
+			(at 238.76 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6603,7 +8672,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 66.04 0)
+			(at 238.76 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6758,6 +8827,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 203.2 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df68e5ca-0672-4c30-bb01-afc59305e0fe")
+		(property "Reference" "#PWR0108"
+			(at 203.2 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 203.2 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 203.2 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8621aed5-0809-4be6-9bf0-5f0bc4bed6e3")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 132.08 57.15 0)
 		(unit 1)
@@ -6890,6 +9025,180 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_US")
+		(at 218.44 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e73bd693-9254-4803-bf44-f23e79c4a326")
+		(property "Reference" "R78"
+			(at 213.36 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "470"
+			(at 212.09 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.456 49.784 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 218.44 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, US symbol"
+			(at 218.44 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "39f29295-7b31-4e18-ba04-671f96a00db8")
+		)
+		(pin "1"
+			(uuid "4f04c78b-1d53-48fc-9e49-1ad07cc28842")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "R78")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:27-21/GHC-YR2T1/3C")
+		(at 207.01 60.96 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e7cc82bb-58fd-47ba-89a4-e08c3a275db1")
+		(property "Reference" "LED7"
+			(at 200.66 63.5 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "~"
+			(at 213.36 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:LED-SMD_L1.7-W0.6-R-RD_GREEN"
+			(at 207.01 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.everlighteurope.com/custom/files/datasheets/DSE-0017443.pdf"
+			(at 207.01 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Lamp Holder Type:- Illumination Color:Green Voltage - Forward(Vf):3.3V Voltage - Forward(Vf):3.3V Power(Watts):- Forward Current:20mA Wavelength - Dominant:528nm Wavelength - Dominant:528nm Peak Wavelength:518nm Diode Configuration:Discrete Diode Lens Col"
+			(at 207.01 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "27-21/GHC-YR2T1/3C"
+			(at 207.01 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "EVERLIGHT(亿光)"
+			(at 207.01 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C131197"
+			(at 207.01 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 207.01 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1ae3f5fe-6d43-4dac-a59f-c5d0fc140fee")
+		)
+		(pin "2"
+			(uuid "b84302ee-ffed-4a48-9cd6-97e351ac583f")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "LED7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 114.3 130.81 180)
 		(unit 1)
@@ -6956,6 +9265,176 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND2")
+		(at 227.33 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eb888bf4-b5da-4e14-9530-038598f17f9d")
+		(property "Reference" "#PWR0111"
+			(at 227.33 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND2"
+			(at 231.14 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND2\" , ground"
+			(at 227.33 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "833ab7af-29aa-4eac-8bfc-15512be1ef06")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:27-21/GHC-YR2T1/3C")
+		(at 218.44 60.96 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f1d77e39-13b2-44e7-8cb8-7b5b78f0ec42")
+		(property "Reference" "LED8"
+			(at 212.09 63.5 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "~"
+			(at 224.79 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:LED-SMD_L1.7-W0.6-R-RD_GREEN"
+			(at 218.44 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.everlighteurope.com/custom/files/datasheets/DSE-0017443.pdf"
+			(at 218.44 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Lamp Holder Type:- Illumination Color:Green Voltage - Forward(Vf):3.3V Voltage - Forward(Vf):3.3V Power(Watts):- Forward Current:20mA Wavelength - Dominant:528nm Wavelength - Dominant:528nm Peak Wavelength:518nm Diode Configuration:Discrete Diode Lens Col"
+			(at 218.44 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "27-21/GHC-YR2T1/3C"
+			(at 218.44 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "EVERLIGHT(亿光)"
+			(at 218.44 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C131197"
+			(at 218.44 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 218.44 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c62981e-a15b-45d5-87ca-78f3459d1905")
+		)
+		(pin "2"
+			(uuid "b818c7da-dc0e-4dd0-b39d-987568ab42ec")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "LED8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 92.71 120.65 0)
 		(unit 1)
@@ -7015,6 +9494,129 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:A0505S-2WR3_C20198315")
+		(at 218.44 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fa759fa1-57c1-4979-95c6-1cac80308793")
+		(property "Reference" "PS3"
+			(at 218.44 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "~"
+			(at 219.456 106.426 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:PWRM-TH_L19.7-W7.1-P2.54_A0505S-2WR3"
+			(at 218.44 84.582 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/A0505S-2WR3/21523511.html"
+			(at 218.44 84.582 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Type:Plastic encapsulated type Number of Outputs:2 Output Power:2W Voltage - Supply:5V Voltage - Supply:5V Conversion Efficiency:85% Conversion Efficiency:85% Output Voltage:±5V Output Voltage:±5V Output Current(Max):200mA Output Current(Max):200mA Isolat"
+			(at 218.44 84.582 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "A0505S-2WR3"
+			(at 219.202 84.836 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "HI-LINK(海凌科)"
+			(at 218.44 84.582 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C20198315"
+			(at 219.202 84.836 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 219.202 84.836 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "物联网通信、传感和电源模组及解决方案"
+			(at 218.44 84.582 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "927efc8c-3982-4438-8ea0-8cdc6a69427d")
+		)
+		(pin "2"
+			(uuid "ede5a74c-7684-4feb-8563-c8eafcc13558")
+		)
+		(pin "5"
+			(uuid "c81478ba-6de4-44dc-ac24-a2d04b51fabc")
+		)
+		(pin "1"
+			(uuid "90f0d9d6-3538-4125-b650-81ddfbd1b43d")
+		)
+		(pin "6"
+			(uuid "a6108750-3c34-4bb1-9ff7-720d6c480bca")
+		)
+		(instances
+			(project ""
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/eb123a23-62a5-4330-ac20-50a83a6f95b2"
+					(reference "PS3")
 					(unit 1)
 				)
 			)
