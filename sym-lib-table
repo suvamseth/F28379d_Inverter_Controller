@@ -9,4 +9,5 @@
   (lib (name "ADA4522-2ARMZ-R7_custom")(type "KiCad")(uri "${KIPRJMOD}/Libraries/ADA4522-2ARMZ-R7/ADA4522-2ARMZ-R7_custom.kicad_sym")(options "")(descr ""))
   (lib (name "AMC1304M25DW")(type "KiCad")(uri "${KIPRJMOD}/Libraries/AMC1304M25DW/AMC1304M25DW.kicad_sym")(options "")(descr ""))
   (lib (name "CDCV304PWR")(type "KiCad")(uri "${KIPRJMOD}/Libraries/CDCV304PWR/CDCV304PWR.kicad_sym")(options "")(descr ""))
+  (lib (name "ADA4522-2")(type "KiCad")(uri "${KIPRJMOD}/Libraries/ADA4522-2.kicad_sym")(options "")(descr ""))
 )

@@ -5432,7 +5432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b7075d3-d669-49c4-bba4-70118743acd5")
-		(property "Reference" "H15"
+		(property "Reference" "H3"
 			(at 157.48 180.3399 0)
 			(effects
 				(font
@@ -5450,7 +5450,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_5mm"
 			(at 154.94 181.61 0)
 			(effects
 				(font
@@ -5480,7 +5480,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "H15")
+					(reference "H3")
 					(unit 1)
 				)
 			)
@@ -5496,7 +5496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ea8727d-fb55-46b6-ac6d-7a09ac91dc3a")
-		(property "Reference" "H14"
+		(property "Reference" "H2"
 			(at 157.48 173.9899 0)
 			(effects
 				(font
@@ -5514,7 +5514,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_5mm"
 			(at 154.94 175.26 0)
 			(effects
 				(font
@@ -5544,7 +5544,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "H14")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -5559,7 +5559,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "41afccf0-421e-43a0-963c-c16173245f85")
-		(property "Reference" "#PWR0189"
+		(property "Reference" "#PWR02"
 			(at 152.4 39.37 0)
 			(effects
 				(font
@@ -5609,7 +5609,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "#PWR0189")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -5625,7 +5625,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "525c0398-1c31-430a-8424-0f4ebbc579a3")
-		(property "Reference" "#PWR0192"
+		(property "Reference" "#PWR03"
 			(at 152.4 44.45 0)
 			(effects
 				(font
@@ -5675,7 +5675,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "#PWR0192")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -5773,7 +5773,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LAUNCHXL-F28379D:MOD_LAUNCHXL-F28379D"
+		(property "Footprint" "LAUNCHXL_F28379D:MOD_LAUNCHXL-F28379D_custom"
 			(at 161.036 13.462 0)
 			(effects
 				(font
@@ -6411,7 +6411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94b4ebda-8d16-48af-bbd9-bf028466efe1")
-		(property "Reference" "H16"
+		(property "Reference" "H4"
 			(at 157.48 186.6899 0)
 			(effects
 				(font
@@ -6429,7 +6429,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_5mm"
 			(at 154.94 187.96 0)
 			(effects
 				(font
@@ -6459,7 +6459,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "H16")
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -6475,7 +6475,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a678ed26-c328-4e08-a3ea-f7e78d4f6bce")
-		(property "Reference" "#PWR0194"
+		(property "Reference" "#PWR06"
 			(at 217.17 64.77 0)
 			(effects
 				(font
@@ -6525,7 +6525,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "#PWR0194")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -6540,7 +6540,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b663adf0-12c2-4fb6-9979-aee8c92ac493")
-		(property "Reference" "#PWR0190"
+		(property "Reference" "#PWR04"
 			(at 153.67 78.74 0)
 			(effects
 				(font
@@ -6590,7 +6590,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "#PWR0190")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -6606,7 +6606,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfbdda74-7d8a-402a-a714-319063bc785b")
-		(property "Reference" "H13"
+		(property "Reference" "H1"
 			(at 157.48 167.6399 0)
 			(effects
 				(font
@@ -6624,7 +6624,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_5mm"
 			(at 154.94 168.91 0)
 			(effects
 				(font
@@ -6654,7 +6654,7 @@
 		(instances
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "H13")
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -6670,7 +6670,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5f788a5-f220-4194-9cae-089aba353d6d")
-		(property "Reference" "#PWR0191"
+		(property "Reference" "#PWR05"
 			(at 153.67 83.82 0)
 			(effects
 				(font
@@ -6720,7 +6720,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "#PWR0191")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -6736,7 +6736,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0e59d6f-17ab-4c43-a2f9-6249929a8292")
-		(property "Reference" "#PWR0193"
+		(property "Reference" "#PWR07"
 			(at 217.17 104.14 0)
 			(effects
 				(font
@@ -6786,7 +6786,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa"
-					(reference "#PWR0193")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)

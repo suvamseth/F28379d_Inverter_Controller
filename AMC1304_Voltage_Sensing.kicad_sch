@@ -4562,7 +4562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01cd72d4-5aa8-4085-a157-655f8b806f9d")
-		(property "Reference" "R92"
+		(property "Reference" "R93"
 			(at 81.28 85.09 90)
 			(effects
 				(font
@@ -4578,7 +4578,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 81.534 90.424 90)
 			(effects
 				(font
@@ -4614,7 +4614,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R92")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -4630,7 +4630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04b97497-e265-4595-bd86-67c280af2fec")
-		(property "Reference" "#PWR0136"
+		(property "Reference" "#PWR0127"
 			(at 119.38 101.6 0)
 			(effects
 				(font
@@ -4680,7 +4680,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0136")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -4695,7 +4695,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "09cf5c5e-08bc-4e28-8efb-1781d67367b6")
-		(property "Reference" "C56"
+		(property "Reference" "C49"
 			(at 105.41 119.38 0)
 			(effects
 				(font
@@ -4713,7 +4713,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 111.76 120.65 0)
 			(effects
 				(font
@@ -4749,7 +4749,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C56")
+					(reference "C49")
 					(unit 1)
 				)
 			)
@@ -4765,7 +4765,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "111193e7-569a-4529-926a-2c4fe923e868")
-		(property "Reference" "U12"
+		(property "Reference" "U11"
 			(at 146.05 15.24 0)
 			(effects
 				(font
@@ -4922,7 +4922,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "U12")
+					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -4937,7 +4937,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "11de0d5f-d42b-49b8-8e80-80fa7c8b05c3")
-		(property "Reference" "#PWR0141"
+		(property "Reference" "#PWR0144"
 			(at 187.96 83.82 0)
 			(effects
 				(font
@@ -4987,7 +4987,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0141")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 			)
@@ -5003,7 +5003,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "153236f4-d203-4c7a-af39-b8148d6d8b72")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR0109"
 			(at 69.85 180.34 0)
 			(effects
 				(font
@@ -5053,7 +5053,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR089")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -5068,7 +5068,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "15b4e542-b519-4a69-94d2-365744a5a195")
-		(property "Reference" "#PWR0167"
+		(property "Reference" "#PWR0153"
 			(at 252.73 133.35 0)
 			(effects
 				(font
@@ -5118,7 +5118,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0167")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -5134,7 +5134,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17e674dc-6c54-4cff-9c2d-3706522c1b32")
-		(property "Reference" "#PWR0130"
+		(property "Reference" "#PWR0108"
 			(at 68.58 118.11 0)
 			(effects
 				(font
@@ -5184,7 +5184,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0130")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -5200,7 +5200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17eae76c-9382-4023-a94b-aaf4c3874beb")
-		(property "Reference" "#PWR0134"
+		(property "Reference" "#PWR0119"
 			(at 107.95 109.22 0)
 			(effects
 				(font
@@ -5251,7 +5251,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0134")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -5267,7 +5267,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "185b295a-0334-42b3-9dbe-f06bf13ba768")
-		(property "Reference" "R84"
+		(property "Reference" "R67"
 			(at 34.29 96.52 90)
 			(effects
 				(font
@@ -5283,7 +5283,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 34.544 101.854 90)
 			(effects
 				(font
@@ -5319,7 +5319,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R84")
+					(reference "R67")
 					(unit 1)
 				)
 			)
@@ -5335,7 +5335,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18f02594-5ef1-43f1-a091-ae1c874703f4")
-		(property "Reference" "R101"
+		(property "Reference" "R84"
 			(at 60.96 156.2099 0)
 			(effects
 				(font
@@ -5353,7 +5353,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 59.436 157.734 90)
 			(effects
 				(font
@@ -5389,7 +5389,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R101")
+					(reference "R84")
 					(unit 1)
 				)
 			)
@@ -5405,7 +5405,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "197454da-ff7a-48f1-a28c-dfd6d4a64686")
-		(property "Reference" "TP5"
+		(property "Reference" "TP14"
 			(at 260.3501 144.78 90)
 			(effects
 				(font
@@ -5423,7 +5423,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
 			(at 254 139.7 0)
 			(effects
 				(font
@@ -5456,7 +5456,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "TP5")
+					(reference "TP14")
 					(unit 1)
 				)
 			)
@@ -5473,7 +5473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a209d24-3182-4e1c-b3b5-2d4504647766")
-		(property "Reference" "D11"
+		(property "Reference" "D10"
 			(at 93.98 113.03 0)
 			(effects
 				(font
@@ -5574,7 +5574,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D11")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -5590,7 +5590,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1aa908d1-dd82-457a-b390-a942b670986e")
-		(property "Reference" "H9"
+		(property "Reference" "H13"
 			(at 40.64 181.6099 90)
 			(effects
 				(font
@@ -5609,7 +5609,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 36.83 181.61 0)
 			(effects
 				(font
@@ -5642,7 +5642,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H9")
+					(reference "H13")
 					(unit 1)
 				)
 			)
@@ -5658,7 +5658,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c2852b8-ec71-4cb4-ba90-62cb9fb6d9a3")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR0110"
 			(at 90.17 24.13 0)
 			(effects
 				(font
@@ -5709,7 +5709,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0117")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -5725,7 +5725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ebb5b26-e678-4337-a763-5025bc93a996")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0107"
 			(at 68.58 60.96 0)
 			(effects
 				(font
@@ -5775,7 +5775,7 @@
 		(instances
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0114")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -5791,7 +5791,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2224bf40-2228-427e-aa45-22c554a7f974")
-		(property "Reference" "R72"
+		(property "Reference" "R65"
 			(at 34.29 39.37 90)
 			(effects
 				(font
@@ -5807,7 +5807,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 34.544 44.704 90)
 			(effects
 				(font
@@ -5843,7 +5843,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R72")
+					(reference "R65")
 					(unit 1)
 				)
 			)
@@ -5859,7 +5859,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22589fbd-0f97-4495-8fa8-dc4b204697e4")
-		(property "Reference" "R103"
+		(property "Reference" "R90"
 			(at 72.39 163.8299 0)
 			(effects
 				(font
@@ -5877,7 +5877,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 70.866 165.354 90)
 			(effects
 				(font
@@ -5913,7 +5913,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R103")
+					(reference "R90")
 					(unit 1)
 				)
 			)
@@ -5929,7 +5929,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "23335593-8521-46ee-8735-89d0a5663454")
-		(property "Reference" "C47"
+		(property "Reference" "C53"
 			(at 120.65 181.6162 0)
 			(effects
 				(font
@@ -5947,7 +5947,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 118.11 182.88 0)
 			(effects
 				(font
@@ -5983,7 +5983,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C47")
+					(reference "C53")
 					(unit 1)
 				)
 			)
@@ -5999,7 +5999,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "237814a4-02e4-4bab-84e7-681a24fac8a7")
-		(property "Reference" "H7"
+		(property "Reference" "H15"
 			(at 53.34 181.6099 90)
 			(effects
 				(font
@@ -6018,7 +6018,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 49.53 181.61 0)
 			(effects
 				(font
@@ -6051,7 +6051,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H7")
+					(reference "H15")
 					(unit 1)
 				)
 			)
@@ -6066,7 +6066,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "249b298b-4ff1-4e38-a0a1-2bbbcf266a12")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR0116"
 			(at 107.95 24.13 0)
 			(effects
 				(font
@@ -6117,7 +6117,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0118")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -6133,7 +6133,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26549676-e0e6-42cd-94ae-a01755041d6b")
-		(property "Reference" "C45"
+		(property "Reference" "C47"
 			(at 97.79 156.2162 0)
 			(effects
 				(font
@@ -6151,7 +6151,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 95.25 157.48 0)
 			(effects
 				(font
@@ -6187,7 +6187,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C45")
+					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -6203,7 +6203,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26da23c8-d8b0-4fe4-b8c9-c874ac90cd75")
-		(property "Reference" "C57"
+		(property "Reference" "C52"
 			(at 119.38 119.3862 0)
 			(effects
 				(font
@@ -6221,7 +6221,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 116.84 120.65 0)
 			(effects
 				(font
@@ -6257,7 +6257,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C57")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -6272,7 +6272,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2891a85c-916a-40bf-9325-605240e39368")
-		(property "Reference" "H10"
+		(property "Reference" "H14"
 			(at 38.1 195.58 90)
 			(effects
 				(font
@@ -6288,7 +6288,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_8.4mm_M8_Pad_TopBottom"
 			(at 36.83 189.23 0)
 			(effects
 				(font
@@ -6329,7 +6329,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H10")
+					(reference "H14")
 					(unit 1)
 				)
 			)
@@ -6344,7 +6344,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "28ee8fe5-3725-4e1e-a2fc-e0bc29de7d0f")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR0120"
 			(at 109.22 143.51 0)
 			(effects
 				(font
@@ -6395,7 +6395,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR092")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)
@@ -6411,7 +6411,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ac59c5b-af26-4fcc-94b1-c3443d890cbe")
-		(property "Reference" "R71"
+		(property "Reference" "R70"
 			(at 41.91 24.13 90)
 			(effects
 				(font
@@ -6427,7 +6427,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 42.164 29.464 90)
 			(effects
 				(font
@@ -6463,7 +6463,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R71")
+					(reference "R70")
 					(unit 1)
 				)
 			)
@@ -6479,7 +6479,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d37264b-1d5e-4359-b34c-4c083e4227b3")
-		(property "Reference" "R75"
+		(property "Reference" "R76"
 			(at 49.53 24.13 90)
 			(effects
 				(font
@@ -6495,7 +6495,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 49.784 29.464 90)
 			(effects
 				(font
@@ -6531,7 +6531,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R75")
+					(reference "R76")
 					(unit 1)
 				)
 			)
@@ -6547,7 +6547,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2fa2b46a-e99c-4383-a280-4bdf2c14e2b9")
-		(property "Reference" "TP1"
+		(property "Reference" "TP13"
 			(at 181.61 144.7799 90)
 			(effects
 				(font
@@ -6565,7 +6565,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
 			(at 176.53 151.13 0)
 			(effects
 				(font
@@ -6598,7 +6598,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "TP1")
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -6613,7 +6613,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3016ad5b-bb0e-45a8-99dc-92ad520e738b")
-		(property "Reference" "#PWR0133"
+		(property "Reference" "#PWR0118"
 			(at 107.95 81.28 0)
 			(effects
 				(font
@@ -6664,7 +6664,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0133")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -6680,7 +6680,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "30d7886f-144a-4a23-a397-afa60ca54902")
-		(property "Reference" "#PWR0129"
+		(property "Reference" "#PWR0105"
 			(at 63.5 87.63 0)
 			(effects
 				(font
@@ -6730,7 +6730,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0129")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -6745,7 +6745,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "31b339c5-af9f-4354-8d8c-4944962c6593")
-		(property "Reference" "H12"
+		(property "Reference" "H8"
 			(at 25.4 195.58 90)
 			(effects
 				(font
@@ -6761,7 +6761,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_8.4mm_M8_Pad_TopBottom"
 			(at 24.13 189.23 0)
 			(effects
 				(font
@@ -6802,7 +6802,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H12")
+					(reference "H8")
 					(unit 1)
 				)
 			)
@@ -6818,7 +6818,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31ba6c6d-463b-4eec-953c-385c9efb2ef9")
-		(property "Reference" "R83"
+		(property "Reference" "R66"
 			(at 34.29 81.28 90)
 			(effects
 				(font
@@ -6834,7 +6834,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 34.036 88.646 90)
 			(effects
 				(font
@@ -6870,7 +6870,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R83")
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -6885,7 +6885,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "336519c0-eaa2-4dc7-9e4c-7203e1d43893")
-		(property "Reference" "#PWR0168"
+		(property "Reference" "#PWR0154"
 			(at 259.08 152.4 0)
 			(effects
 				(font
@@ -6935,7 +6935,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0168")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -6951,7 +6951,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "362f5866-baff-4606-9fe5-500ccf5a405c")
-		(property "Reference" "R74"
+		(property "Reference" "R82"
 			(at 59.69 36.8299 0)
 			(effects
 				(font
@@ -6969,7 +6969,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 58.166 38.354 90)
 			(effects
 				(font
@@ -7005,7 +7005,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R74")
+					(reference "R82")
 					(unit 1)
 				)
 			)
@@ -7020,7 +7020,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "365c0256-9908-4871-8e6a-046d500ec555")
-		(property "Reference" "R56"
+		(property "Reference" "R92"
 			(at 81.28 46.99 90)
 			(effects
 				(font
@@ -7036,7 +7036,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 81.026 42.926 90)
 			(effects
 				(font
@@ -7072,7 +7072,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R56")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -7088,7 +7088,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "374dae06-7779-42fe-8973-7bfb7dc4b40c")
-		(property "Reference" "C67"
+		(property "Reference" "C62"
 			(at 234.9438 40.64 0)
 			(effects
 				(font
@@ -7106,7 +7106,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 233.68 38.1 0)
 			(effects
 				(font
@@ -7142,7 +7142,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C67")
+					(reference "C62")
 					(unit 1)
 				)
 			)
@@ -7158,7 +7158,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37c5ad0e-1995-49c2-8142-e50e29bc37a3")
-		(property "Reference" "R111"
+		(property "Reference" "R104"
 			(at 255.2701 53.34 0)
 			(effects
 				(font
@@ -7176,7 +7176,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 253.746 51.816 90)
 			(effects
 				(font
@@ -7212,7 +7212,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R111")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -7228,7 +7228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a3d8526-8cc7-4da4-9acc-cb1ff3624863")
-		(property "Reference" "R108"
+		(property "Reference" "R101"
 			(at 234.9501 53.34 0)
 			(effects
 				(font
@@ -7246,7 +7246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 233.426 51.816 90)
 			(effects
 				(font
@@ -7282,7 +7282,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R108")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -7298,7 +7298,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a4663df-d0f2-466b-b13a-15b522842435")
-		(property "Reference" "C49"
+		(property "Reference" "C59"
 			(at 185.4263 133.35 90)
 			(effects
 				(font
@@ -7314,7 +7314,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 185.42 139.7 0)
 			(effects
 				(font
@@ -7350,7 +7350,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C49")
+					(reference "C59")
 					(unit 1)
 				)
 			)
@@ -7366,7 +7366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c740d02-15fb-43ea-8d80-65c33e89eb21")
-		(property "Reference" "R91"
+		(property "Reference" "R88"
 			(at 71.12 101.5999 0)
 			(effects
 				(font
@@ -7384,7 +7384,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 69.596 103.124 90)
 			(effects
 				(font
@@ -7420,7 +7420,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R91")
+					(reference "R88")
 					(unit 1)
 				)
 			)
@@ -7436,7 +7436,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4448d1a7-4962-45b4-8203-15d66a46aa9d")
-		(property "Reference" "#PWR0137"
+		(property "Reference" "#PWR0128"
 			(at 119.38 115.57 0)
 			(effects
 				(font
@@ -7486,7 +7486,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0137")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -7502,7 +7502,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "449a8f79-58b9-49c6-ade0-38bbe630a233")
-		(property "Reference" "#PWR0166"
+		(property "Reference" "#PWR0152"
 			(at 250.19 39.37 0)
 			(effects
 				(font
@@ -7552,7 +7552,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0166")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -7567,7 +7567,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "45232d57-f819-4ee5-9253-7715585f4425")
-		(property "Reference" "H3"
+		(property "Reference" "H10"
 			(at 34.29 72.39 90)
 			(effects
 				(font
@@ -7583,7 +7583,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_8.4mm_M8_Pad_TopBottom"
 			(at 33.02 66.04 0)
 			(effects
 				(font
@@ -7624,7 +7624,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H3")
+					(reference "H10")
 					(unit 1)
 				)
 			)
@@ -7639,7 +7639,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "46174b8b-1899-4c28-9139-bc847306a26d")
-		(property "Reference" "H8"
+		(property "Reference" "H16"
 			(at 50.8 195.58 90)
 			(effects
 				(font
@@ -7655,7 +7655,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_8.4mm_M8_Pad_TopBottom"
 			(at 49.53 189.23 0)
 			(effects
 				(font
@@ -7696,7 +7696,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H8")
+					(reference "H16")
 					(unit 1)
 				)
 			)
@@ -7711,7 +7711,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4856f020-36cd-403a-9e6b-48b071f8cb12")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR0148"
 			(at 227.33 82.55 0)
 			(effects
 				(font
@@ -7761,7 +7761,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0162")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -7777,7 +7777,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "48aec4af-0109-4105-a9fd-43f6ae2bf582")
-		(property "Reference" "H11"
+		(property "Reference" "H7"
 			(at 27.94 181.6099 90)
 			(effects
 				(font
@@ -7795,7 +7795,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 24.13 181.61 0)
 			(effects
 				(font
@@ -7828,7 +7828,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H11")
+					(reference "H7")
 					(unit 1)
 				)
 			)
@@ -7843,7 +7843,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4923f3ca-3f35-4917-88db-7e146426898e")
-		(property "Reference" "#PWR0160"
+		(property "Reference" "#PWR0146"
 			(at 209.55 50.8 0)
 			(effects
 				(font
@@ -7893,7 +7893,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0160")
+					(reference "#PWR0146")
 					(unit 1)
 				)
 			)
@@ -7908,7 +7908,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4ab981a7-f6df-4846-a7d0-ff24c12feda6")
-		(property "Reference" "#PWR0154"
+		(property "Reference" "#PWR0138"
 			(at 170.18 152.4 0)
 			(effects
 				(font
@@ -7958,7 +7958,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0154")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 			)
@@ -7974,7 +7974,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ba21798-eb85-439d-b7c6-0c788838dbee")
-		(property "Reference" "#PWR0161"
+		(property "Reference" "#PWR0147"
 			(at 209.55 77.47 0)
 			(effects
 				(font
@@ -8024,7 +8024,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0161")
+					(reference "#PWR0147")
 					(unit 1)
 				)
 			)
@@ -8040,7 +8040,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4bd9ab1b-ba84-4dde-aade-99b3562daa64")
-		(property "Reference" "D8"
+		(property "Reference" "D7"
 			(at 93.98 20.32 0)
 			(effects
 				(font
@@ -8141,7 +8141,7 @@
 		(instances
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D8")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -8157,7 +8157,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4cf28145-9ee5-490a-8622-33a308f95f19")
-		(property "Reference" "R66"
+		(property "Reference" "R81"
 			(at 50.8 158.75 90)
 			(effects
 				(font
@@ -8173,7 +8173,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 51.054 164.084 90)
 			(effects
 				(font
@@ -8209,7 +8209,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R66")
+					(reference "R81")
 					(unit 1)
 				)
 			)
@@ -8225,7 +8225,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d4ea298-a49d-4854-86ca-57c74a00f11b")
-		(property "Reference" "TP3"
+		(property "Reference" "TP12"
 			(at 180.34 82.5499 90)
 			(effects
 				(font
@@ -8243,7 +8243,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
 			(at 175.26 88.9 0)
 			(effects
 				(font
@@ -8276,7 +8276,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "TP3")
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -8292,7 +8292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e515a4f-984a-4336-b5b4-90ad43c537bb")
-		(property "Reference" "R90"
+		(property "Reference" "R87"
 			(at 71.12 86.3599 0)
 			(effects
 				(font
@@ -8310,7 +8310,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 69.596 87.884 90)
 			(effects
 				(font
@@ -8346,7 +8346,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R90")
+					(reference "R87")
 					(unit 1)
 				)
 			)
@@ -8361,7 +8361,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "51f013af-f246-4e8f-a3cc-13f9d1184034")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR0135"
 			(at 168.91 53.34 0)
 			(effects
 				(font
@@ -8411,7 +8411,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0122")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 			)
@@ -8427,7 +8427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5232e36a-85b5-4cfe-867c-85743ee39ab5")
-		(property "Reference" "D7"
+		(property "Reference" "D11"
 			(at 95.25 139.7 0)
 			(effects
 				(font
@@ -8528,7 +8528,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D7")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -8544,7 +8544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5424a609-c3ba-492e-80c9-07db28ede4c5")
-		(property "Reference" "C66"
+		(property "Reference" "C61"
 			(at 223.5138 82.55 0)
 			(effects
 				(font
@@ -8562,7 +8562,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 222.25 80.01 0)
 			(effects
 				(font
@@ -8598,7 +8598,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C66")
+					(reference "C61")
 					(unit 1)
 				)
 			)
@@ -8614,7 +8614,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5549dd72-eea2-476e-920b-6ee5626afe46")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR0104"
 			(at 63.5 30.48 0)
 			(effects
 				(font
@@ -8664,7 +8664,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0115")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -8680,7 +8680,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "56f13f29-57c8-4d36-b48a-4f454ac31226")
-		(property "Reference" "R112"
+		(property "Reference" "R105"
 			(at 265.4301 53.34 0)
 			(effects
 				(font
@@ -8698,7 +8698,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 263.906 51.816 90)
 			(effects
 				(font
@@ -8734,7 +8734,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R112")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -8749,7 +8749,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "598e732f-3b00-4d0d-b1e4-7ee97b64dfeb")
-		(property "Reference" "C46"
+		(property "Reference" "C50"
 			(at 106.68 181.61 0)
 			(effects
 				(font
@@ -8767,7 +8767,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 113.03 182.88 0)
 			(effects
 				(font
@@ -8803,7 +8803,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C46")
+					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -8819,7 +8819,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c8efe95-b7d3-43d5-bd85-ffe70a3b6da4")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR0106"
 			(at 64.77 149.86 0)
 			(effects
 				(font
@@ -8869,7 +8869,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR088")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -8885,7 +8885,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5f085e75-ab62-4c85-94d4-08808bfddde7")
-		(property "Reference" "R73"
+		(property "Reference" "R71"
 			(at 41.91 39.37 90)
 			(effects
 				(font
@@ -8901,7 +8901,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 42.164 44.704 90)
 			(effects
 				(font
@@ -8937,7 +8937,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R73")
+					(reference "R71")
 					(unit 1)
 				)
 			)
@@ -8953,7 +8953,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6054684d-c4b8-4197-8073-866bbb0ecd05")
-		(property "Reference" "C48"
+		(property "Reference" "C56"
 			(at 123.19 167.6462 0)
 			(effects
 				(font
@@ -8971,7 +8971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 120.65 168.91 0)
 			(effects
 				(font
@@ -9007,7 +9007,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C48")
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -9023,7 +9023,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60e3b3ef-1dcd-4ffd-883e-f9fcf631d690")
-		(property "Reference" "R102"
+		(property "Reference" "R89"
 			(at 72.39 148.5899 0)
 			(effects
 				(font
@@ -9041,7 +9041,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 70.866 150.114 90)
 			(effects
 				(font
@@ -9077,7 +9077,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R102")
+					(reference "R89")
 					(unit 1)
 				)
 			)
@@ -9092,7 +9092,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "63863c8d-6ad4-4dea-8ec2-edbb21c7615b")
-		(property "Reference" "C65"
+		(property "Reference" "C60"
 			(at 223.52 68.58 0)
 			(effects
 				(font
@@ -9110,7 +9110,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 222.25 74.93 0)
 			(effects
 				(font
@@ -9146,7 +9146,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C65")
+					(reference "C60")
 					(unit 1)
 				)
 			)
@@ -9162,7 +9162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "651a0ae2-0523-4987-b524-d773a39dbf37")
-		(property "Reference" "R62"
+		(property "Reference" "R69"
 			(at 35.56 158.75 90)
 			(effects
 				(font
@@ -9178,7 +9178,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 35.814 164.084 90)
 			(effects
 				(font
@@ -9214,7 +9214,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R62")
+					(reference "R69")
 					(unit 1)
 				)
 			)
@@ -9229,7 +9229,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "668c40ea-04f6-4baa-b881-b7a0f13ffc23")
-		(property "Reference" "R82"
+		(property "Reference" "R97"
 			(at 182.88 31.75 90)
 			(effects
 				(font
@@ -9245,7 +9245,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 183.134 35.814 90)
 			(effects
 				(font
@@ -9281,7 +9281,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R82")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -9297,7 +9297,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "69b33b3e-ccb6-4229-9eb4-fdcc6d1b24e0")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0140"
 			(at 175.26 22.86 0)
 			(effects
 				(font
@@ -9347,7 +9347,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0123")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 			)
@@ -9362,7 +9362,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6af2c8f2-8530-4d17-a31f-4d0d1d7ba3a1")
-		(property "Reference" "R105"
+		(property "Reference" "R96"
 			(at 82.55 166.37 90)
 			(effects
 				(font
@@ -9378,7 +9378,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 82.296 162.306 90)
 			(effects
 				(font
@@ -9414,7 +9414,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R105")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -9430,7 +9430,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c2cff97-8816-4fcc-a7a4-7c236c871bc3")
-		(property "Reference" "U11"
+		(property "Reference" "U13"
 			(at 147.32 134.62 0)
 			(effects
 				(font
@@ -9587,7 +9587,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "U11")
+					(reference "U13")
 					(unit 1)
 				)
 			)
@@ -9603,7 +9603,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6dee96f5-debf-450c-8d79-181d6bcf471c")
-		(property "Reference" "#PWR0135"
+		(property "Reference" "#PWR0123"
 			(at 114.3 133.35 0)
 			(effects
 				(font
@@ -9653,7 +9653,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0135")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -9669,7 +9669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e74c7f1-9e15-4292-8813-06c915a6cd69")
-		(property "Reference" "R85"
+		(property "Reference" "R72"
 			(at 41.91 81.28 90)
 			(effects
 				(font
@@ -9685,7 +9685,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 42.164 86.614 90)
 			(effects
 				(font
@@ -9721,7 +9721,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R85")
+					(reference "R72")
 					(unit 1)
 				)
 			)
@@ -9736,7 +9736,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6ee40647-257b-403e-9231-c9ab37962035")
-		(property "Reference" "R106"
+		(property "Reference" "R99"
 			(at 184.15 151.13 90)
 			(effects
 				(font
@@ -9752,7 +9752,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 184.404 155.194 90)
 			(effects
 				(font
@@ -9788,7 +9788,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R106")
+					(reference "R99")
 					(unit 1)
 				)
 			)
@@ -9804,7 +9804,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "70a1e725-7b4f-4105-aa99-1fbd44f55e49")
-		(property "Reference" "R87"
+		(property "Reference" "R78"
 			(at 49.53 81.28 90)
 			(effects
 				(font
@@ -9820,7 +9820,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 49.784 86.614 90)
 			(effects
 				(font
@@ -9856,7 +9856,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R87")
+					(reference "R78")
 					(unit 1)
 				)
 			)
@@ -9872,7 +9872,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73ab2e3b-37d9-435e-a47c-867ff8e04d3e")
-		(property "Reference" "C68"
+		(property "Reference" "C63"
 			(at 237.4838 85.09 0)
 			(effects
 				(font
@@ -9890,7 +9890,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 236.22 82.55 0)
 			(effects
 				(font
@@ -9926,7 +9926,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C68")
+					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -9942,7 +9942,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c8c6210-89b6-492c-ae1a-ca782d8ef50c")
-		(property "Reference" "#PWR0132"
+		(property "Reference" "#PWR0113"
 			(at 90.17 109.22 0)
 			(effects
 				(font
@@ -9993,7 +9993,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0132")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -10008,7 +10008,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7d187d6c-b828-49d6-89e2-ef68bd032cbc")
-		(property "Reference" "C52"
+		(property "Reference" "C48"
 			(at 105.41 62.23 0)
 			(effects
 				(font
@@ -10026,7 +10026,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 111.76 63.5 0)
 			(effects
 				(font
@@ -10062,7 +10062,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C52")
+					(reference "C48")
 					(unit 1)
 				)
 			)
@@ -10078,7 +10078,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "806d5ec8-a5e1-4bdf-acfc-aa3238b38723")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0131"
 			(at 128.27 58.42 0)
 			(effects
 				(font
@@ -10128,7 +10128,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0128")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -10143,7 +10143,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "841e4c6f-46db-475e-864b-71b3c918cc71")
-		(property "Reference" "#PWR0140"
+		(property "Reference" "#PWR0137"
 			(at 168.91 110.49 0)
 			(effects
 				(font
@@ -10193,7 +10193,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0140")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 			)
@@ -10209,7 +10209,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8467e5e4-f896-4c80-bcfd-f0a53fd7cc70")
-		(property "Reference" "TP2"
+		(property "Reference" "TP11"
 			(at 180.34 25.3999 90)
 			(effects
 				(font
@@ -10227,7 +10227,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
 			(at 175.26 31.75 0)
 			(effects
 				(font
@@ -10260,7 +10260,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "TP2")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -10276,7 +10276,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85027da5-75ca-43c5-9946-d944af755c41")
-		(property "Reference" "R79"
+		(property "Reference" "R85"
 			(at 71.12 29.2099 0)
 			(effects
 				(font
@@ -10294,7 +10294,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 69.596 30.734 90)
 			(effects
 				(font
@@ -10330,7 +10330,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R79")
+					(reference "R85")
 					(unit 1)
 				)
 			)
@@ -10346,7 +10346,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86cbaecc-07ee-443f-bff8-b206b03ce81f")
-		(property "Reference" "C51"
+		(property "Reference" "C57"
 			(at 184.1563 13.97 90)
 			(effects
 				(font
@@ -10362,7 +10362,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 184.15 20.32 0)
 			(effects
 				(font
@@ -10398,7 +10398,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C51")
+					(reference "C57")
 					(unit 1)
 				)
 			)
@@ -10414,7 +10414,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86ef2af0-dc67-4524-a637-fce4afaa608c")
-		(property "Reference" "R63"
+		(property "Reference" "R74"
 			(at 43.18 143.51 90)
 			(effects
 				(font
@@ -10430,7 +10430,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 43.434 148.844 90)
 			(effects
 				(font
@@ -10466,7 +10466,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R63")
+					(reference "R74")
 					(unit 1)
 				)
 			)
@@ -10482,7 +10482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88fff720-09be-4d14-b935-a07850285058")
-		(property "Reference" "C53"
+		(property "Reference" "C51"
 			(at 119.38 62.2362 0)
 			(effects
 				(font
@@ -10500,7 +10500,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 116.84 63.5 0)
 			(effects
 				(font
@@ -10536,7 +10536,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C53")
+					(reference "C51")
 					(unit 1)
 				)
 			)
@@ -10552,7 +10552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89854621-268e-46f7-a356-e1cab7edb901")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR0129"
 			(at 120.65 163.83 0)
 			(effects
 				(font
@@ -10602,7 +10602,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR096")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -10618,7 +10618,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8a6183bd-485f-433e-a2e7-c7c13b747980")
-		(property "Reference" "R109"
+		(property "Reference" "R102"
 			(at 245.1101 53.34 0)
 			(effects
 				(font
@@ -10636,7 +10636,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 243.586 51.816 90)
 			(effects
 				(font
@@ -10672,7 +10672,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R109")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -10688,7 +10688,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b56b3a3-1a47-4009-afa4-665adc9b30d5")
-		(property "Reference" "H6"
+		(property "Reference" "H5"
 			(at 19.05 80.01 90)
 			(effects
 				(font
@@ -10704,7 +10704,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 20.32 86.36 0)
 			(effects
 				(font
@@ -10737,7 +10737,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H6")
+					(reference "H5")
 					(unit 1)
 				)
 			)
@@ -10753,7 +10753,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b7c2a6c-d98a-4548-9af3-5c9f452a11f2")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR0115"
 			(at 91.44 171.45 0)
 			(effects
 				(font
@@ -10804,7 +10804,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR091")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -10819,7 +10819,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8c336aab-4fb6-45ea-b31c-44ae7d4726f5")
-		(property "Reference" "H1"
+		(property "Reference" "H6"
 			(at 19.05 90.17 90)
 			(effects
 				(font
@@ -10835,7 +10835,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_8.4mm_M8_Pad_TopBottom"
 			(at 20.32 96.52 0)
 			(effects
 				(font
@@ -10876,7 +10876,7 @@
 		(instances
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H1")
+					(reference "H6")
 					(unit 1)
 				)
 			)
@@ -10892,7 +10892,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9261a841-4843-4e1d-9ae8-7da5330a8cee")
-		(property "Reference" "R88"
+		(property "Reference" "R79"
 			(at 49.53 96.52 90)
 			(effects
 				(font
@@ -10908,7 +10908,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 49.784 101.854 90)
 			(effects
 				(font
@@ -10944,7 +10944,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R88")
+					(reference "R79")
 					(unit 1)
 				)
 			)
@@ -10960,7 +10960,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9282f9d3-3349-40a3-a554-651590fd350f")
-		(property "Reference" "C55"
+		(property "Reference" "C46"
 			(at 96.52 93.9862 0)
 			(effects
 				(font
@@ -10978,7 +10978,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 93.98 95.25 0)
 			(effects
 				(font
@@ -11014,7 +11014,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C55")
+					(reference "C46")
 					(unit 1)
 				)
 			)
@@ -11030,7 +11030,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "93b1b377-1ddd-4f2b-ad2b-27486fe5a106")
-		(property "Reference" "H4"
+		(property "Reference" "H11"
 			(at 36.83 118.1099 90)
 			(effects
 				(font
@@ -11048,7 +11048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 33.02 119.38 0)
 			(effects
 				(font
@@ -11081,7 +11081,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H4")
+					(reference "H11")
 					(unit 1)
 				)
 			)
@@ -11097,7 +11097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "942c1add-3c13-47f0-a116-106986de3cd1")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0126"
 			(at 119.38 58.42 0)
 			(effects
 				(font
@@ -11147,7 +11147,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0127")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -11162,7 +11162,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "95de8133-fbd8-4ef3-8f80-9c4a2e0dd2d6")
-		(property "Reference" "R110"
+		(property "Reference" "R103"
 			(at 254 147.32 90)
 			(effects
 				(font
@@ -11178,7 +11178,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 249.936 147.574 90)
 			(effects
 				(font
@@ -11214,7 +11214,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R110")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -11230,7 +11230,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "961d4b3c-d712-4d88-ae86-161d3b88f0a3")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR0124"
 			(at 115.57 195.58 0)
 			(effects
 				(font
@@ -11280,7 +11280,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR095")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -11296,7 +11296,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96aa8cb0-d721-45a1-8cb4-9bd79fc773e1")
-		(property "Reference" "#PWR0138"
+		(property "Reference" "#PWR0132"
 			(at 128.27 115.57 0)
 			(effects
 				(font
@@ -11346,7 +11346,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0138")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -11362,7 +11362,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9893f40b-da94-4233-801a-a55f63f2c90e")
-		(property "Reference" "C69"
+		(property "Reference" "C64"
 			(at 271.78 148.5963 90)
 			(effects
 				(font
@@ -11378,7 +11378,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 265.43 148.59 0)
 			(effects
 				(font
@@ -11414,7 +11414,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C69")
+					(reference "C64")
 					(unit 1)
 				)
 			)
@@ -11430,7 +11430,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e2bc051-8881-4649-934c-96c92733a389")
-		(property "Reference" "R104"
+		(property "Reference" "R95"
 			(at 82.55 147.32 90)
 			(effects
 				(font
@@ -11446,7 +11446,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 82.804 152.654 90)
 			(effects
 				(font
@@ -11482,7 +11482,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R104")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -11498,7 +11498,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f58cc86-336a-4e70-9612-5aeca6a455d4")
-		(property "Reference" "R61"
+		(property "Reference" "R68"
 			(at 35.56 143.51 90)
 			(effects
 				(font
@@ -11514,7 +11514,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 35.306 150.876 90)
 			(effects
 				(font
@@ -11550,7 +11550,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R61")
+					(reference "R68")
 					(unit 1)
 				)
 			)
@@ -11565,7 +11565,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a5f9b1af-cb3c-4faf-b5ab-cbafdd21b004")
-		(property "Reference" "H5"
+		(property "Reference" "H12"
 			(at 34.29 133.35 90)
 			(effects
 				(font
@@ -11581,7 +11581,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_8.4mm_M8_Pad_TopBottom"
 			(at 33.02 127 0)
 			(effects
 				(font
@@ -11622,7 +11622,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H5")
+					(reference "H12")
 					(unit 1)
 				)
 			)
@@ -11638,7 +11638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aa8b7bdb-1428-4cbc-91f7-fde1814df083")
-		(property "Reference" "U14"
+		(property "Reference" "U12"
 			(at 146.05 72.39 0)
 			(effects
 				(font
@@ -11795,7 +11795,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "U14")
+					(reference "U12")
 					(unit 1)
 				)
 			)
@@ -11811,7 +11811,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ada3a551-bd74-46f2-a6a8-8de0a1441bdf")
-		(property "Reference" "#PWR0131"
+		(property "Reference" "#PWR0112"
 			(at 90.17 81.28 0)
 			(effects
 				(font
@@ -11862,7 +11862,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0131")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -11877,7 +11877,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b7838f82-459f-48dd-8b22-9c64671b9de5")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR0149"
 			(at 227.33 92.71 0)
 			(effects
 				(font
@@ -11927,7 +11927,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0163")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -11943,7 +11943,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b80b6b94-d59f-407b-a35f-0cb18fc1d287")
-		(property "Reference" "C50"
+		(property "Reference" "C45"
 			(at 96.52 36.8362 0)
 			(effects
 				(font
@@ -11961,7 +11961,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 93.98 38.1 0)
 			(effects
 				(font
@@ -11997,7 +11997,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C50")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -12013,7 +12013,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b92130ab-24d5-4812-bba9-b3f859832d27")
-		(property "Reference" "#PWR0152"
+		(property "Reference" "#PWR0130"
 			(at 120.65 177.8 0)
 			(effects
 				(font
@@ -12063,7 +12063,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0152")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -12079,7 +12079,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ba7131c8-5698-4fc5-b8a0-2aee03725f5b")
-		(property "Reference" "D14"
+		(property "Reference" "D13"
 			(at 274.32 43.18 0)
 			(effects
 				(font
@@ -12149,7 +12149,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D14")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -12166,7 +12166,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be8e69a4-fa45-4d56-abc3-35d72af0871c")
-		(property "Reference" "D9"
+		(property "Reference" "D8"
 			(at 93.98 55.88 0)
 			(effects
 				(font
@@ -12267,7 +12267,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D9")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -12283,7 +12283,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be97f523-e351-4233-935e-808c7a104271")
-		(property "Reference" "R89"
+		(property "Reference" "R83"
 			(at 59.69 93.9799 0)
 			(effects
 				(font
@@ -12301,7 +12301,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 58.166 95.504 90)
 			(effects
 				(font
@@ -12337,7 +12337,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R89")
+					(reference "R83")
 					(unit 1)
 				)
 			)
@@ -12353,7 +12353,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c0e2e7d7-3185-4c03-a33a-42b021961f97")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR0141"
 			(at 175.26 77.47 0)
 			(effects
 				(font
@@ -12403,7 +12403,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR087")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -12418,7 +12418,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c34178c3-76ca-441f-b6c1-90854b87b0e6")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR0151"
 			(at 241.3 77.47 0)
 			(effects
 				(font
@@ -12468,7 +12468,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0165")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -12484,7 +12484,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c6c8e0ed-07b9-4ec4-88c0-d70dc639f516")
-		(property "Reference" "R107"
+		(property "Reference" "R100"
 			(at 234.95 63.5 90)
 			(effects
 				(font
@@ -12500,7 +12500,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 227.584 63.246 90)
 			(effects
 				(font
@@ -12536,7 +12536,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R107")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -12552,7 +12552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7e19152-de69-4878-94c4-0772cf4b872d")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR0117"
 			(at 107.95 52.07 0)
 			(effects
 				(font
@@ -12603,7 +12603,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0120")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -12619,7 +12619,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c88273fe-a285-46c5-81e9-dd6d37d48e84")
-		(property "Reference" "J9"
+		(property "Reference" "J3"
 			(at 274.32 26.67 0)
 			(effects
 				(font
@@ -12635,7 +12635,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
 			(at 265.43 26.67 0)
 			(effects
 				(font
@@ -12671,7 +12671,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "J9")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -12687,7 +12687,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d380efb9-50d2-4446-9dbf-307821bac1b8")
-		(property "Reference" "#PWR0153"
+		(property "Reference" "#PWR0133"
 			(at 129.54 177.8 0)
 			(effects
 				(font
@@ -12737,7 +12737,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0153")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 			)
@@ -12753,7 +12753,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d401a16b-c810-4001-b5b1-9515b1649e5e")
-		(property "Reference" "R81"
+		(property "Reference" "R91"
 			(at 81.28 27.94 90)
 			(effects
 				(font
@@ -12769,7 +12769,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 81.534 33.274 90)
 			(effects
 				(font
@@ -12805,7 +12805,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R81")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -12820,7 +12820,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d5bd9933-af78-498d-8f5b-146978c37050")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR0143"
 			(at 187.96 26.67 0)
 			(effects
 				(font
@@ -12870,7 +12870,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0124")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 			)
@@ -12886,7 +12886,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6364e80-5d6c-42aa-be74-ea502bf9623c")
-		(property "Reference" "C58"
+		(property "Reference" "C55"
 			(at 121.92 105.4162 0)
 			(effects
 				(font
@@ -12904,7 +12904,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 119.38 106.68 0)
 			(effects
 				(font
@@ -12940,7 +12940,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C58")
+					(reference "C55")
 					(unit 1)
 				)
 			)
@@ -12955,7 +12955,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d8053552-058b-44b5-85e4-42c994293a52")
-		(property "Reference" "#PWR0139"
+		(property "Reference" "#PWR0136"
 			(at 168.91 90.17 0)
 			(effects
 				(font
@@ -13005,7 +13005,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0139")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 			)
@@ -13020,7 +13020,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d9a170e4-6343-4988-8538-4f569c7b9991")
-		(property "Reference" "R94"
+		(property "Reference" "R98"
 			(at 182.88 88.9 90)
 			(effects
 				(font
@@ -13036,7 +13036,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 183.134 92.964 90)
 			(effects
 				(font
@@ -13072,7 +13072,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R94")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -13106,7 +13106,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 119.38 49.53 0)
 			(effects
 				(font
@@ -13157,7 +13157,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "dbdbedd2-98a8-4380-a0ab-aea20cc37d49")
-		(property "Reference" "R93"
+		(property "Reference" "R94"
 			(at 81.28 104.14 90)
 			(effects
 				(font
@@ -13173,7 +13173,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 81.026 100.076 90)
 			(effects
 				(font
@@ -13209,7 +13209,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R93")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -13225,7 +13225,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dc5982f1-824b-445f-98f4-8ce2ca449703")
-		(property "Reference" "R64"
+		(property "Reference" "R75"
 			(at 43.18 158.75 90)
 			(effects
 				(font
@@ -13241,7 +13241,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 43.434 164.084 90)
 			(effects
 				(font
@@ -13277,7 +13277,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R64")
+					(reference "R75")
 					(unit 1)
 				)
 			)
@@ -13293,7 +13293,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e08db7bf-f2fa-432c-8928-fa13e04c9cba")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR0111"
 			(at 90.17 52.07 0)
 			(effects
 				(font
@@ -13344,7 +13344,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0119")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -13360,7 +13360,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0a665fb-1cfd-4523-bb8b-a6b969798ac4")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR0121"
 			(at 109.22 171.45 0)
 			(effects
 				(font
@@ -13411,7 +13411,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR093")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -13427,7 +13427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e23ce074-164d-40a1-9372-7d3d9c67d352")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR0114"
 			(at 91.44 143.51 0)
 			(effects
 				(font
@@ -13478,7 +13478,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR090")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -13494,7 +13494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e26c00da-137c-43b7-8316-d7eb96f8fb27")
-		(property "Reference" "R86"
+		(property "Reference" "R73"
 			(at 41.91 96.52 90)
 			(effects
 				(font
@@ -13510,7 +13510,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 42.164 101.854 90)
 			(effects
 				(font
@@ -13546,7 +13546,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R86")
+					(reference "R73")
 					(unit 1)
 				)
 			)
@@ -13562,7 +13562,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e2923625-70d3-4fc1-a96a-7ddeea011d44")
-		(property "Reference" "#PWR0169"
+		(property "Reference" "#PWR0155"
 			(at 265.43 139.7 0)
 			(effects
 				(font
@@ -13612,7 +13612,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0169")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -13628,7 +13628,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e47c9a31-9dd4-4d1f-a52c-b9ee82f61886")
-		(property "Reference" "R65"
+		(property "Reference" "R80"
 			(at 50.8 143.51 90)
 			(effects
 				(font
@@ -13644,7 +13644,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 51.054 148.844 90)
 			(effects
 				(font
@@ -13680,7 +13680,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R65")
+					(reference "R80")
 					(unit 1)
 				)
 			)
@@ -13696,7 +13696,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea0c511b-6486-4d07-ad9e-f64d4e1cbffd")
-		(property "Reference" "U16"
+		(property "Reference" "U14"
 			(at 270.51 110.49 0)
 			(effects
 				(font
@@ -13853,7 +13853,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "U16")
+					(reference "U14")
 					(unit 1)
 				)
 			)
@@ -13869,7 +13869,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec076b46-8f02-4454-abe5-754045474a94")
-		(property "Reference" "R76"
+		(property "Reference" "R77"
 			(at 49.53 39.37 90)
 			(effects
 				(font
@@ -13885,7 +13885,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 49.784 44.704 90)
 			(effects
 				(font
@@ -13921,7 +13921,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R76")
+					(reference "R77")
 					(unit 1)
 				)
 			)
@@ -13937,7 +13937,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "edfd37c2-2e1d-4123-99d4-e5042a41fedf")
-		(property "Reference" "R70"
+		(property "Reference" "R64"
 			(at 34.29 24.13 90)
 			(effects
 				(font
@@ -13953,7 +13953,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 34.036 31.496 90)
 			(effects
 				(font
@@ -13989,7 +13989,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R70")
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -14071,7 +14071,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f19adb1d-60b8-48d0-8940-0d106f00fafc")
-		(property "Reference" "D10"
+		(property "Reference" "D9"
 			(at 93.98 77.47 0)
 			(effects
 				(font
@@ -14172,7 +14172,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D10")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -14188,7 +14188,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f56be5ab-c7d4-4953-9305-72ab68bf661a")
-		(property "Reference" "#PWR0156"
+		(property "Reference" "#PWR0142"
 			(at 176.53 139.7 0)
 			(effects
 				(font
@@ -14238,7 +14238,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0156")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 			)
@@ -14253,7 +14253,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f5ccd26a-0707-4fb3-b0a8-fa39fd85cdf6")
-		(property "Reference" "#PWR0157"
+		(property "Reference" "#PWR0145"
 			(at 189.23 146.05 0)
 			(effects
 				(font
@@ -14303,7 +14303,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0157")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 			)
@@ -14318,7 +14318,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f7d23046-9322-4e1d-b728-d1f8c955c8cb")
-		(property "Reference" "#PWR0164"
+		(property "Reference" "#PWR0150"
 			(at 232.41 133.35 0)
 			(effects
 				(font
@@ -14368,7 +14368,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0164")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -14384,7 +14384,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f94b042a-adea-47bb-9d69-896e235be464")
-		(property "Reference" "C59"
+		(property "Reference" "C58"
 			(at 184.1563 71.12 90)
 			(effects
 				(font
@@ -14400,7 +14400,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 184.15 77.47 0)
 			(effects
 				(font
@@ -14436,7 +14436,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "C59")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -14452,7 +14452,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f9857857-ff84-40a9-8b78-c4eac126b83f")
-		(property "Reference" "H2"
+		(property "Reference" "H9"
 			(at 36.83 57.1499 90)
 			(effects
 				(font
@@ -14470,7 +14470,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_Wire:SolderWire-2.5sqmm_1x01_D2.4mm_OD3.6mm"
 			(at 33.02 58.42 0)
 			(effects
 				(font
@@ -14503,7 +14503,7 @@
 		(instances
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "H2")
+					(reference "H9")
 					(unit 1)
 				)
 			)
@@ -14519,7 +14519,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "faaf67a9-cd11-49dc-a7a6-8147f2fcabbc")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0122"
 			(at 114.3 76.2 0)
 			(effects
 				(font
@@ -14569,7 +14569,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0126")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -14584,7 +14584,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fac27391-5fdd-4f1f-a198-05dee8472037")
-		(property "Reference" "#PWR0155"
+		(property "Reference" "#PWR0139"
 			(at 170.18 172.72 0)
 			(effects
 				(font
@@ -14634,7 +14634,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0155")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 			)
@@ -14650,7 +14650,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb77b2cf-6404-4022-a2d5-e9697f01a211")
-		(property "Reference" "R80"
+		(property "Reference" "R86"
 			(at 71.12 44.4499 0)
 			(effects
 				(font
@@ -14668,7 +14668,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 69.596 45.974 90)
 			(effects
 				(font
@@ -14704,7 +14704,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "R80")
+					(reference "R86")
 					(unit 1)
 				)
 			)
@@ -14719,7 +14719,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fc5942f9-dbbb-456f-b9df-937a91a08443")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR0134"
 			(at 168.91 33.02 0)
 			(effects
 				(font
@@ -14769,7 +14769,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0121")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 			)
@@ -14786,7 +14786,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ffd1f6c0-9411-481a-a3fb-b213474217bc")
-		(property "Reference" "D13"
+		(property "Reference" "D12"
 			(at 95.25 175.26 0)
 			(effects
 				(font
@@ -14887,7 +14887,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D13")
+					(reference "D12")
 					(unit 1)
 				)
 			)
