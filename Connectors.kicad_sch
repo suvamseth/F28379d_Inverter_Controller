@@ -6689,7 +6689,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0d5e65e9-68a6-4640-8a3b-ddd9f21c4fc0")
-		(property "Reference" "R111"
+		(property "Reference" "R114"
 			(at 93.98 143.51 0)
 			(effects
 				(font
@@ -6743,7 +6743,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R111")
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -6888,7 +6888,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "0fc415f9-03c3-45cc-a886-377fa04609f0")
-		(property "Reference" "R114"
+		(property "Reference" "R117"
 			(at 105.41 143.51 0)
 			(effects
 				(font
@@ -6942,7 +6942,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R114")
+					(reference "R117")
 					(unit 1)
 				)
 			)
@@ -7127,7 +7127,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "19aae57f-93e4-4279-852a-86a2f304a160")
-		(property "Reference" "R113"
+		(property "Reference" "R116"
 			(at 105.41 96.52 0)
 			(effects
 				(font
@@ -7181,7 +7181,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R113")
+					(reference "R116")
 					(unit 1)
 				)
 			)
@@ -7196,7 +7196,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1df2b1a8-27dc-4cf5-a729-57bb1a06436f")
-		(property "Reference" "R116"
+		(property "Reference" "R119"
 			(at 128.27 96.52 0)
 			(effects
 				(font
@@ -7250,7 +7250,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R116")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -7265,7 +7265,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "282b7721-28a4-480e-881d-81f2b81f453c")
-		(property "Reference" "R120"
+		(property "Reference" "R123"
 			(at 139.7 143.51 0)
 			(effects
 				(font
@@ -7319,7 +7319,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R120")
+					(reference "R123")
 					(unit 1)
 				)
 			)
@@ -7399,7 +7399,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2f0529d5-b213-4f0d-a7de-330d9ae3c759")
-		(property "Reference" "R112"
+		(property "Reference" "R115"
 			(at 105.41 52.07 0)
 			(effects
 				(font
@@ -7453,7 +7453,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R112")
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -7669,7 +7669,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "39843350-58a1-4995-853c-3ac6a865d84b")
-		(property "Reference" "R118"
+		(property "Reference" "R121"
 			(at 139.7 52.07 0)
 			(effects
 				(font
@@ -7723,7 +7723,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R118")
+					(reference "R121")
 					(unit 1)
 				)
 			)
@@ -8059,7 +8059,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5022ab2e-a9fe-48b2-b027-ea4613f94539")
-		(property "Reference" "R124"
+		(property "Reference" "R127"
 			(at 212.09 55.88 0)
 			(effects
 				(font
@@ -8113,7 +8113,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R124")
+					(reference "R127")
 					(unit 1)
 				)
 			)
@@ -8345,7 +8345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "PCM_SparkFun-Semiconductor-Standard:SOT23-3"
 			(at 219.71 78.105 0)
 			(effects
 				(font
@@ -9239,7 +9239,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "957ffa03-c563-4493-8b41-b9b8cf855992")
-		(property "Reference" "R119"
+		(property "Reference" "R122"
 			(at 139.7 96.52 0)
 			(effects
 				(font
@@ -9293,7 +9293,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R119")
+					(reference "R122")
 					(unit 1)
 				)
 			)
@@ -9308,7 +9308,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "98f8487e-8603-4ffb-a9cf-4d86ae91c15c")
-		(property "Reference" "R121"
+		(property "Reference" "R124"
 			(at 167.64 73.66 90)
 			(effects
 				(font
@@ -9360,7 +9360,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R121")
+					(reference "R124")
 					(unit 1)
 				)
 			)
@@ -9610,7 +9610,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9d8b8ecd-25c2-4b74-bf05-e179b2b5068c")
-		(property "Reference" "R117"
+		(property "Reference" "R120"
 			(at 128.27 143.51 0)
 			(effects
 				(font
@@ -9664,7 +9664,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R117")
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -9777,7 +9777,7 @@
 				)
 			)
 		)
-		(property "Value" "~"
+		(property "Value" "D-Sub 9pin-Female"
 			(at 57.15 66.04 0)
 			(effects
 				(font
@@ -10039,7 +10039,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b7d61d0a-c49c-462c-abd2-c99daf0050d0")
-		(property "Reference" "R122"
+		(property "Reference" "R125"
 			(at 172.72 55.88 0)
 			(effects
 				(font
@@ -10093,7 +10093,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R122")
+					(reference "R125")
 					(unit 1)
 				)
 			)
@@ -10450,7 +10450,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "PCM_SparkFun-Semiconductor-Standard:SOT23-3"
 			(at 180.34 78.105 0)
 			(effects
 				(font
@@ -10713,7 +10713,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c74e3315-e508-478b-8be5-f092625c1e85")
-		(property "Reference" "R123"
+		(property "Reference" "R126"
 			(at 207.01 73.66 90)
 			(effects
 				(font
@@ -10765,7 +10765,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R123")
+					(reference "R126")
 					(unit 1)
 				)
 			)
@@ -11048,7 +11048,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "d43d6506-2f18-4ca9-bff8-8562f40e47b0")
-		(property "Reference" "R109"
+		(property "Reference" "R112"
 			(at 93.98 52.07 0)
 			(effects
 				(font
@@ -11102,7 +11102,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R109")
+					(reference "R112")
 					(unit 1)
 				)
 			)
@@ -11631,7 +11631,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "ee2d5f98-8f5a-49e0-a799-b618718b502f")
-		(property "Reference" "R115"
+		(property "Reference" "R118"
 			(at 128.27 52.07 0)
 			(effects
 				(font
@@ -11685,7 +11685,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R115")
+					(reference "R118")
 					(unit 1)
 				)
 			)
@@ -12253,7 +12253,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "fc017de7-50b7-4a0c-9b55-f0abb5703321")
-		(property "Reference" "R110"
+		(property "Reference" "R113"
 			(at 93.98 96.52 0)
 			(effects
 				(font
@@ -12307,7 +12307,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/ff93edbc-ce5e-4ef1-a941-ad084a6cc51a"
-					(reference "R110")
+					(reference "R113")
 					(unit 1)
 				)
 			)

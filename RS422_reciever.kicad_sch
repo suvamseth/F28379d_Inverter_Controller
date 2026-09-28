@@ -2397,12 +2397,6 @@
 		(uuid "3e5eca38-0f3b-4e48-a68c-0facf2c632dc")
 	)
 	(junction
-		(at 154.94 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "47130f4d-cd6d-4f63-abda-0fec48efd75c")
-	)
-	(junction
 		(at 247.65 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2419,12 +2413,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6de3f643-6a0a-40a1-864b-179f5c1a50b0")
-	)
-	(junction
-		(at 154.94 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "74b05c01-967d-488a-b4ec-8c275367af48")
 	)
 	(junction
 		(at 271.78 107.95)
@@ -2449,12 +2437,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "936d1713-02a7-4fa9-a3d0-493353cc99de")
-	)
-	(junction
-		(at 154.94 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "95365de1-3099-4e57-bd13-b557f77cca00")
 	)
 	(junction
 		(at 247.65 96.52)
@@ -2882,7 +2864,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 92.71) (xy 154.94 92.71)
+			(xy 147.32 92.71) (xy 168.91 92.71)
 		)
 		(stroke
 			(width 0)
@@ -2939,16 +2921,6 @@
 			(type default)
 		)
 		(uuid "73484a36-d58e-4640-a609-50fb1159ed94")
-	)
-	(wire
-		(pts
-			(xy 154.94 92.71) (xy 168.91 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73b79e4d-ca70-42c4-aa96-00d86b6906ac")
 	)
 	(wire
 		(pts
@@ -3079,16 +3051,6 @@
 			(type default)
 		)
 		(uuid "adfb798d-766b-42ed-9b40-84b45333bcc8")
-	)
-	(wire
-		(pts
-			(xy 147.32 107.95) (xy 154.94 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1a05675-bb3c-48d3-812c-222b9843805d")
 	)
 	(wire
 		(pts
@@ -3252,7 +3214,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 100.33) (xy 154.94 100.33)
+			(xy 147.32 100.33) (xy 166.37 100.33)
 		)
 		(stroke
 			(width 0)
@@ -3272,7 +3234,7 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 107.95) (xy 163.83 107.95)
+			(xy 147.32 107.95) (xy 163.83 107.95)
 		)
 		(stroke
 			(width 0)
@@ -3319,16 +3281,6 @@
 			(type default)
 		)
 		(uuid "f996d8c8-13e2-4e1d-bd83-f974753924c1")
-	)
-	(wire
-		(pts
-			(xy 154.94 100.33) (xy 166.37 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc5b75d0-3458-4477-a718-b7b39859af3a")
 	)
 	(wire
 		(pts
@@ -4786,7 +4738,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "PCM_SparkFun-Semiconductor-Standard:SOT23-3"
 			(at 233.68 51.435 0)
 			(effects
 				(font
@@ -5633,74 +5585,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 154.94 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "839a8cb2-759f-4f24-bb91-77b8f5c9f1e8")
-		(property "Reference" "TP3"
-			(at 157.48 104.6479 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 157.48 105.9179 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
-			(at 160.02 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 160.02 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 154.94 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "13e35457-e3e6-4c44-a4b6-262be83e5d15")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/0d8ed8f3-a990-41aa-afeb-1f68a32360ed"
-					(reference "TP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 266.7 100.33 0)
 		(unit 1)
@@ -5765,74 +5649,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/0d8ed8f3-a990-41aa-afeb-1f68a32360ed"
 					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 154.94 100.33 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8b96011c-4bc1-4f28-b3db-452de15e5248")
-		(property "Reference" "TP2"
-			(at 157.48 97.0279 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 157.48 98.2979 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
-			(at 160.02 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 160.02 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 154.94 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5c976a51-7299-4ff4-abcf-1d87c3a62b61")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/0d8ed8f3-a990-41aa-afeb-1f68a32360ed"
-					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -6472,74 +6288,6 @@
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/0d8ed8f3-a990-41aa-afeb-1f68a32360ed"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 154.94 92.71 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c8029b85-7695-464f-9e81-408db6e87ff1")
-		(property "Reference" "TP1"
-			(at 157.48 89.4079 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 157.48 90.6779 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
-			(at 160.02 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 160.02 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 154.94 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e84964d1-9d5e-4ad9-aeda-e8057c0c8c8f")
-		)
-		(instances
-			(project ""
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/0d8ed8f3-a990-41aa-afeb-1f68a32360ed"
-					(reference "TP1")
 					(unit 1)
 				)
 			)

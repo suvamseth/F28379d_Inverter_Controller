@@ -2523,7 +2523,7 @@
 	)
 	(text_box "ADC protection\n"
 		(exclude_from_sim no)
-		(at 33.02 34.29 0)
+		(at 34.29 33.02 0)
 		(size 40.64 114.3)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -6663,7 +6663,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ae51152-e416-457f-ad11-c351e9c9a319")
-		(property "Reference" "R50"
+		(property "Reference" "R52"
 			(at 187.96 86.36 90)
 			(effects
 				(font
@@ -6715,7 +6715,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R50")
+					(reference "R52")
 					(unit 1)
 				)
 			)
@@ -6996,7 +6996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10560ad6-bf7d-4395-aa1e-b9670fa0e24f")
-		(property "Reference" "R44"
+		(property "Reference" "R47"
 			(at 148.59 80.01 90)
 			(effects
 				(font
@@ -7048,7 +7048,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R44")
+					(reference "R47")
 					(unit 1)
 				)
 			)
@@ -7632,7 +7632,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "1a757d55-0000-44c2-9368-e3dd99f78c0e")
-		(property "Reference" "R127"
+		(property "Reference" "R45"
 			(at 138.43 115.57 90)
 			(effects
 				(font
@@ -7684,7 +7684,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R127")
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -8125,7 +8125,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "29ec5906-bf5f-4c08-80cf-d44e7a5a4f82")
 		(property "Reference" "D1"
 			(at 68.58 45.4659 90)
@@ -8136,14 +8135,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "~"
-			(at 68.58 46.7359 90)
+		(property "Value" "BAT54"
+			(at 68.58 48.26 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
@@ -8245,7 +8243,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2a2765c6-917f-4512-8b54-4a7e66e7f627")
-		(property "Reference" "R62"
+		(property "Reference" "R65"
 			(at 245.11 90.1699 0)
 			(effects
 				(font
@@ -8307,7 +8305,124 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R62")
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:BAT54_C545546")
+		(at 66.04 135.89 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a88d24c-63a8-49c1-9c3e-b4bdaae06aa2")
+		(property "Reference" "D6"
+			(at 68.58 135.6359 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54"
+			(at 68.58 138.43 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(at 66.04 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAT54/566695.html"
+			(at 66.04 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode Configuration:Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:200mA Reverse Leakage Current (Ir):2uA@25V Non-Repetitive Peak Forward Surge Current:600mA"
+			(at 66.04 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "BAT54"
+			(at 66.04 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UMW(友台半导体)"
+			(at 66.04 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C545546"
+			(at 66.04 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 66.04 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "电压:30V 电流:200mA"
+			(at 66.04 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "0b0f29da-6d9b-4184-b184-3f26187059db")
+		)
+		(pin "1"
+			(uuid "c6d7f892-c124-4939-9d36-2ad40990722c")
+		)
+		(pin "2"
+			(uuid "f0dd7add-c5e0-4ab0-9b78-c066316b12d7")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -8819,7 +8934,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3112db86-61bd-4f7a-8a4e-1e4e1582b911")
-		(property "Reference" "R63"
+		(property "Reference" "R66"
 			(at 245.11 129.5399 0)
 			(effects
 				(font
@@ -8881,7 +8996,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R63")
+					(reference "R66")
 					(unit 1)
 				)
 			)
@@ -8896,7 +9011,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "311df10a-b854-4bf6-b0e7-1fd1daf94a54")
-		(property "Reference" "R46"
+		(property "Reference" "R49"
 			(at 179.07 97.79 90)
 			(effects
 				(font
@@ -8948,7 +9063,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R46")
+					(reference "R49")
 					(unit 1)
 				)
 			)
@@ -9028,7 +9143,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "375e370c-978a-4d2d-99c3-a169712a7a06")
-		(property "Reference" "R126"
+		(property "Reference" "R43"
 			(at 138.43 74.93 90)
 			(effects
 				(font
@@ -9080,7 +9195,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R126")
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -9292,7 +9407,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3bb6ccad-710c-475d-a157-35150ce46834")
 		(property "Reference" "D2"
 			(at 68.58 56.8959 90)
@@ -9303,14 +9417,13 @@
 				(justify left)
 			)
 		)
-		(property "Value" "~"
-			(at 68.58 58.1659 90)
+		(property "Value" "BAT54"
+			(at 68.58 59.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
 			)
 		)
 		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
@@ -9413,7 +9526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3df09cf3-435e-450b-8a58-0b619e22b9f7")
-		(property "Reference" "R49"
+		(property "Reference" "R54"
 			(at 189.23 46.99 90)
 			(effects
 				(font
@@ -9465,7 +9578,7 @@
 		(instances
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R49")
+					(reference "R54")
 					(unit 1)
 				)
 			)
@@ -9534,125 +9647,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
 					(reference "R24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EasyEDA_Lib:BAT54_C545546")
-		(at 66.04 96.52 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ef5d109-a62c-4a2d-a4d8-843e54f4c453")
-		(property "Reference" "D4"
-			(at 68.58 96.2659 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "~"
-			(at 68.58 97.5359 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 66.04 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAT54/566695.html"
-			(at 66.04 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:200mA Reverse Leakage Current (Ir):2uA@25V Non-Repetitive Peak Forward Surge Current:600mA"
-			(at 66.04 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAT54"
-			(at 66.04 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "UMW(友台半导体)"
-			(at 66.04 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C545546"
-			(at 66.04 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 66.04 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "电压:30V 电流:200mA"
-			(at 66.04 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "7c7078ef-3e87-41d8-b75b-4d0a983272af")
-		)
-		(pin "1"
-			(uuid "f10b064d-15d6-45d4-8b42-b824c5ccc0c7")
-		)
-		(pin "2"
-			(uuid "0979feaf-5c38-4601-83a0-b428e312fc43")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -9906,7 +9900,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "457686eb-547f-4d98-ba40-38b86736261a")
-		(property "Reference" "R53"
+		(property "Reference" "R56"
 			(at 198.12 88.8999 0)
 			(effects
 				(font
@@ -9960,7 +9954,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R53")
+					(reference "R56")
 					(unit 1)
 				)
 			)
@@ -10111,7 +10105,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47cfa5a6-71fe-4b49-96e0-d58c1502cc6b")
-		(property "Reference" "R45"
+		(property "Reference" "R48"
 			(at 148.59 119.38 90)
 			(effects
 				(font
@@ -10163,7 +10157,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R45")
+					(reference "R48")
 					(unit 1)
 				)
 			)
@@ -10668,7 +10662,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5831a63b-e244-40e1-b47a-390055796657")
-		(property "Reference" "R60"
+		(property "Reference" "R63"
 			(at 229.87 50.8 90)
 			(effects
 				(font
@@ -10720,7 +10714,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R60")
+					(reference "R63")
 					(unit 1)
 				)
 			)
@@ -10806,7 +10800,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a0377cd-5a04-47d4-850b-6737a9c6fa1d")
-		(property "Reference" "R51"
+		(property "Reference" "R53"
 			(at 187.96 125.73 90)
 			(effects
 				(font
@@ -10858,7 +10852,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R51")
+					(reference "R53")
 					(unit 1)
 				)
 			)
@@ -11384,7 +11378,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6722f5fd-5f11-4d0c-b5de-724a03dcb70e")
-		(property "Reference" "R55"
+		(property "Reference" "R58"
 			(at 198.12 128.2699 0)
 			(effects
 				(font
@@ -11438,7 +11432,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R55")
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -11589,7 +11583,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "6e9ab85d-a3b4-4404-8cfe-981a8e0ebe33")
-		(property "Reference" "R42"
+		(property "Reference" "R44"
 			(at 138.43 109.22 90)
 			(effects
 				(font
@@ -11641,7 +11635,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R42")
+					(reference "R44")
 					(unit 1)
 				)
 			)
@@ -11711,6 +11705,123 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
 					(reference "C43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:BAT54_C545546")
+		(at 66.04 124.46 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74398c2c-2fa4-483f-9a75-4eb7bfba2296")
+		(property "Reference" "D5"
+			(at 68.58 124.2059 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54"
+			(at 68.58 127 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(at 66.04 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAT54/566695.html"
+			(at 66.04 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode Configuration:Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:200mA Reverse Leakage Current (Ir):2uA@25V Non-Repetitive Peak Forward Surge Current:600mA"
+			(at 66.04 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "BAT54"
+			(at 66.04 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UMW(友台半导体)"
+			(at 66.04 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C545546"
+			(at 66.04 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 66.04 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "电压:30V 电流:200mA"
+			(at 66.04 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "ca71aaf4-42ce-4c69-a1b1-538f0eab7fae")
+		)
+		(pin "1"
+			(uuid "a43ad102-31af-4ef8-9303-1d0eb6a6df15")
+		)
+		(pin "2"
+			(uuid "010efd7a-4dd1-44aa-af6c-c85b1676bc7e")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -11926,7 +12037,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "7a4887d2-5e56-44d5-9791-c97e1b0e9673")
-		(property "Reference" "R61"
+		(property "Reference" "R64"
 			(at 245.11 50.7999 0)
 			(effects
 				(font
@@ -11988,7 +12099,7 @@
 		(instances
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R61")
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -12070,7 +12181,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "84fd6200-9611-4341-a4ea-1b4b91369be3")
-		(property "Reference" "R41"
+		(property "Reference" "R42"
 			(at 138.43 68.58 90)
 			(effects
 				(font
@@ -12122,7 +12233,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R41")
+					(reference "R42")
 					(unit 1)
 				)
 			)
@@ -12690,244 +12801,6 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA_Lib:BAT54_C545546")
-		(at 66.04 85.09 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8d5f05f0-68a4-44b7-aa82-cc0752dd3452")
-		(property "Reference" "D3"
-			(at 68.58 84.8359 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "~"
-			(at 68.58 86.1059 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 66.04 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAT54/566695.html"
-			(at 66.04 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:200mA Reverse Leakage Current (Ir):2uA@25V Non-Repetitive Peak Forward Surge Current:600mA"
-			(at 66.04 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAT54"
-			(at 66.04 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "UMW(友台半导体)"
-			(at 66.04 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C545546"
-			(at 66.04 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 66.04 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "电压:30V 电流:200mA"
-			(at 66.04 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "07cd6a20-c43d-4bea-86fa-059091a8eaf1")
-		)
-		(pin "1"
-			(uuid "727c9649-010a-4002-9bf8-6a84258bcceb")
-		)
-		(pin "2"
-			(uuid "b87a6020-3e72-4691-b018-450dc8ba197e")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EasyEDA_Lib:BAT54_C545546")
-		(at 66.04 135.89 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8edf67d4-2012-4eba-8dc9-c1b48ebdb895")
-		(property "Reference" "D6"
-			(at 68.58 135.6359 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "~"
-			(at 68.58 136.9059 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAT54/566695.html"
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:200mA Reverse Leakage Current (Ir):2uA@25V Non-Repetitive Peak Forward Surge Current:600mA"
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAT54"
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "UMW(友台半导体)"
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C545546"
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "电压:30V 电流:200mA"
-			(at 66.04 135.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "d068ae0c-0ebc-4cba-8680-949c3e9c65c2")
-		)
-		(pin "1"
-			(uuid "3e0bf3e6-abed-4cee-b25d-0a43c2f9d393")
-		)
-		(pin "2"
-			(uuid "08c1dec5-0d21-45c2-a0ec-d40910bba18a")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 104.14 176.53 0)
 		(unit 1)
@@ -13223,7 +13096,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 220.6752 54.61 0)
 			(effects
 				(font
@@ -13410,7 +13283,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "9ce68dc0-455d-45b7-9fa6-7d56babd54d2")
-		(property "Reference" "R40"
+		(property "Reference" "R41"
 			(at 138.43 34.29 90)
 			(effects
 				(font
@@ -13462,7 +13335,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R40")
+					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -13835,7 +13708,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "a8cf7eb7-a1d3-41bd-9b06-7150ec23660f")
-		(property "Reference" "R47"
+		(property "Reference" "R50"
 			(at 179.07 137.16 90)
 			(effects
 				(font
@@ -13887,7 +13760,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R47")
+					(reference "R50")
 					(unit 1)
 				)
 			)
@@ -13903,7 +13776,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab387dd1-6411-468e-8fa2-c8f029d09329")
-		(property "Reference" "R52"
+		(property "Reference" "R55"
 			(at 198.12 81.2799 0)
 			(effects
 				(font
@@ -13957,7 +13830,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R52")
+					(reference "R55")
 					(unit 1)
 				)
 			)
@@ -14368,125 +14241,6 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA_Lib:BAT54_C545546")
-		(at 66.04 124.46 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b319ff82-932a-4997-8dc4-ef6638eaac6c")
-		(property "Reference" "D5"
-			(at 68.58 124.2059 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "~"
-			(at 68.58 125.4759 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 66.04 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAT54/566695.html"
-			(at 66.04 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:200mA Reverse Leakage Current (Ir):2uA@25V Non-Repetitive Peak Forward Surge Current:600mA"
-			(at 66.04 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAT54"
-			(at 66.04 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "UMW(友台半导体)"
-			(at 66.04 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C545546"
-			(at 66.04 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 66.04 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "电压:30V 电流:200mA"
-			(at 66.04 124.46 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "3"
-			(uuid "ad7a7104-7aad-469f-a312-8d0c9ad9c87c")
-		)
-		(pin "1"
-			(uuid "65344ac7-9406-49a2-9f81-a11d948c3ad9")
-		)
-		(pin "2"
-			(uuid "8d816cf1-6154-4d00-8113-42e6f46e64ff")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 41.91 62.23 0)
 		(unit 1)
@@ -14824,6 +14578,123 @@
 		)
 	)
 	(symbol
+		(lib_id "EasyEDA_Lib:BAT54_C545546")
+		(at 66.04 96.52 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c355a7f1-387f-4d00-b124-643819d126d7")
+		(property "Reference" "D4"
+			(at 68.58 96.2659 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54"
+			(at 68.58 99.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(at 66.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAT54/566695.html"
+			(at 66.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode Configuration:Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:200mA Reverse Leakage Current (Ir):2uA@25V Non-Repetitive Peak Forward Surge Current:600mA"
+			(at 66.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "BAT54"
+			(at 66.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UMW(友台半导体)"
+			(at 66.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C545546"
+			(at 66.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 66.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "电压:30V 电流:200mA"
+			(at 66.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "192033f9-fcd9-4a20-8001-16e4b2cd62c1")
+		)
+		(pin "1"
+			(uuid "d1e30074-03fc-447a-a540-b5d81b2e6342")
+		)
+		(pin "2"
+			(uuid "54b39ee3-c470-4de1-a042-d23708f57b2d")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 118.11 128.27 0)
 		(unit 1)
@@ -15099,7 +14970,7 @@
 		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c8b26ed1-fe01-49aa-98f0-f6358dadc9e6")
-		(property "Reference" "R57"
+		(property "Reference" "R60"
 			(at 199.39 49.5299 0)
 			(effects
 				(font
@@ -15153,7 +15024,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R57")
+					(reference "R60")
 					(unit 1)
 				)
 			)
@@ -15186,7 +15057,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 219.4052 133.35 0)
 			(effects
 				(font
@@ -15671,7 +15542,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6dff0ca-7409-425a-8f6e-74360a416212")
-		(property "Reference" "R54"
+		(property "Reference" "R57"
 			(at 198.12 120.6499 0)
 			(effects
 				(font
@@ -15725,7 +15596,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R54")
+					(reference "R57")
 					(unit 1)
 				)
 			)
@@ -16094,7 +15965,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "de74b3f3-1111-4033-89c5-16248c64cce7")
-		(property "Reference" "R48"
+		(property "Reference" "R51"
 			(at 180.34 58.42 90)
 			(effects
 				(font
@@ -16146,7 +16017,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R48")
+					(reference "R51")
 					(unit 1)
 				)
 			)
@@ -16162,7 +16033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de92bfa7-0db6-4411-8c98-d883b740d398")
-		(property "Reference" "R43"
+		(property "Reference" "R46"
 			(at 148.59 40.64 90)
 			(effects
 				(font
@@ -16214,7 +16085,7 @@
 		(instances
 			(project ""
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R43")
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -16295,7 +16166,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e12df726-b6f3-477e-b97b-3db868c143c1")
-		(property "Reference" "R125"
+		(property "Reference" "R40"
 			(at 138.43 27.94 90)
 			(effects
 				(font
@@ -16347,7 +16218,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R125")
+					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -16363,7 +16234,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1a88f4f-086c-48f4-8fd6-67687efdcb7f")
-		(property "Reference" "R56"
+		(property "Reference" "R59"
 			(at 199.39 41.9099 0)
 			(effects
 				(font
@@ -16417,7 +16288,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R56")
+					(reference "R59")
 					(unit 1)
 				)
 			)
@@ -16432,7 +16303,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e22b57f7-2e01-4c31-a45d-b861e74a5814")
-		(property "Reference" "R58"
+		(property "Reference" "R61"
 			(at 228.6 90.17 90)
 			(effects
 				(font
@@ -16484,7 +16355,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R58")
+					(reference "R61")
 					(unit 1)
 				)
 			)
@@ -16584,7 +16455,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 219.4052 93.98 0)
 			(effects
 				(font
@@ -16757,6 +16628,123 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
 					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:BAT54_C545546")
+		(at 66.04 85.09 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ebe6778f-5fe2-4afc-9c14-4ca54c33f1cc")
+		(property "Reference" "D3"
+			(at 68.58 84.8359 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BAT54"
+			(at 68.58 87.63 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAT54/566695.html"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Diode Configuration:Independent Voltage - Forward(Vf@If):1V@100mA Voltage - DC Reverse(Vr):30V Current - Rectified:200mA Reverse Leakage Current (Ir):2uA@25V Non-Repetitive Peak Forward Surge Current:600mA"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "BAT54"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UMW(友台半导体)"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C545546"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "电压:30V 电流:200mA"
+			(at 66.04 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "611f1261-8697-4898-86bf-1aa81befd583")
+		)
+		(pin "1"
+			(uuid "8a51942a-880b-4f97-bf16-0477687e5825")
+		)
+		(pin "2"
+			(uuid "808a48cf-123a-4528-88aa-bd419d2200bc")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -16975,7 +16963,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "f9e7b9e1-b4df-4238-8fa8-0f0ee4a34fe0")
-		(property "Reference" "R59"
+		(property "Reference" "R62"
 			(at 228.6 129.54 90)
 			(effects
 				(font
@@ -17027,7 +17015,7 @@
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/001bc5d0-6338-4234-800f-225a8ffe9399"
-					(reference "R59")
+					(reference "R62")
 					(unit 1)
 				)
 			)
