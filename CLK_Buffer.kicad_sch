@@ -8,298 +8,6 @@
 		(title "F2983d-Daughter Board")
 	)
 	(lib_symbols
-		(symbol "CDCV304PWR:CDCV304PWR"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "U"
-				(at -12.7 13.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "CDCV304PWR"
-				(at -12.7 -16.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "CDCV304PWR:SOP65P640X120-8N"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MF" "Texas Instruments"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Description_1" "General purpose and PCI-X 1:4 LVCMOS clock buffer"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Package" "TSSOP-8 Texas Instruments"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Price" "None"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/CDCV304PWR/Texas+Instruments/view-part/?ref=snap"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "MP" "CDCV304PWR"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "Check_prices" "https://www.snapeda.com/parts/CDCV304PWR/Texas+Instruments/view-part/?ref=eda"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(symbol "CDCV304PWR_0_0"
-				(rectangle
-					(start -12.7 -12.7)
-					(end 12.7 12.7)
-					(stroke
-						(width 0.41)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input clock
-					(at -17.78 5.08 0)
-					(length 5.08)
-					(name "CLKIN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 2.54 0)
-					(length 5.08)
-					(name "OE"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 10.16 180)
-					(length 5.08)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 5.08 180)
-					(length 5.08)
-					(name "1Y0"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 2.54 180)
-					(length 5.08)
-					(name "1Y1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 0 180)
-					(length 5.08)
-					(name "1Y2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 -2.54 180)
-					(length 5.08)
-					(name "1Y3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -10.16 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -784,33 +492,27 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "SparkFun-PowerSymbol:3.3V"
-			(power)
-			(pin_names
-				(offset 0)
-			)
+		(symbol "EasyEDA_Lib:CDCV304PWR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "3.3V"
-				(at 0 3.81 0)
-				(do_not_autoplace)
+			(property "Reference" "U"
+				(at 0 0 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA_Lib:TSSOP-8_L4.4-W3.0-P0.65-LS6.4-BL"
 				(at 0 0 0)
 				(effects
 					(font
@@ -819,7 +521,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "https://www.ti.com/cn/lit/ds/symlink/cdcv304.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -828,16 +530,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"3.3V\""
-				(at 0 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "SparkFun global power"
+			(property "Description" "Output Frequency(Max):200MHz Number of Inputs:1 Number of outputs:4 Voltage - Supply:2.3V~3.6V Voltage - Supply:2.3V~3.6V Output Skew:- Operating Temperature:-40°C~+85°C Operating Temperature:-40°C~+85°C Features:Output enable/shutdown"
 				(at 0 0 0)
 				(effects
 					(font
@@ -846,50 +539,89 @@
 					(hide yes)
 				)
 			)
-			(symbol "3.3V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
+			(property "Manufacturer Part" "CDCV304PWR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
 					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
+					(hide yes)
 				)
 			)
-			(symbol "3.3V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
+			(property "Manufacturer" "TI(德州仪器)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 					(hide yes)
-					(name "3.3V"
+				)
+			)
+			(property "Supplier Part" "C105237"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "200 MHz 通用时钟缓冲器，符合PCI-X规范"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CDCV304PWR_1_0"
+				(rectangle
+					(start -10.16 -6.858)
+					(end 10.16 6.858)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -8.89 5.588)
+					(radius 0.381)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -8.89 5.588)
+					(radius 0.381)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 3.81 0)
+					(length 2.54)
+					(name "CLKIN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -897,6 +629,132 @@
 						)
 					)
 					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 1.27 0)
+					(length 2.54)
+					(name "OE"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 -1.27 0)
+					(length 2.54)
+					(name "1Y0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -12.7 -3.81 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 3.81 180)
+					(length 2.54)
+					(name "1Y3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 1.27 180)
+					(length 2.54)
+					(name "1Y2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 -1.27 180)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 12.7 -3.81 180)
+					(length 2.54)
+					(name "1Y1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1340,26 +1198,36 @@
 		)
 	)
 	(junction
-		(at 156.21 104.14)
+		(at 95.25 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9c392cda-b991-46fb-9f35-f7020e86d089")
+		(uuid "ba4c80be-b4ad-44ad-b4b3-62838a48e47c")
 	)
 	(junction
-		(at 156.21 109.22)
+		(at 114.3 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f0aaece3-055e-411d-b33c-dc721703370e")
+		(uuid "bc4c885b-0611-4d47-bcc0-71b3aef4d820")
 	)
 	(wire
 		(pts
-			(xy 120.65 100.33) (xy 120.65 101.6)
+			(xy 146.05 100.33) (xy 156.21 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0c2a7a48-da0e-4270-b860-d4c0c6e1ad4a")
+		(uuid "06b50f49-6c43-4a3b-aed0-6417b8388484")
+	)
+	(wire
+		(pts
+			(xy 120.65 110.49) (xy 120.65 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0fbbfc83-1b90-44df-9689-c2b0f3a8e9f0")
 	)
 	(wire
 		(pts
@@ -1373,73 +1241,63 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 109.22) (xy 156.21 109.22)
+			(xy 95.25 86.36) (xy 95.25 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "30470977-f39b-4633-b71d-9d3adeb76f96")
+		(uuid "3e580cad-6ef0-4dc6-b265-3fd510f2e87e")
 	)
 	(wire
 		(pts
-			(xy 113.03 104.14) (xy 120.65 104.14)
+			(xy 151.13 96.52) (xy 151.13 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "335796ba-55fd-40fc-aba6-f6cf8b19c5fe")
+		(uuid "3ee93d4a-19c4-4f22-859e-6eba79659372")
 	)
 	(wire
 		(pts
-			(xy 156.21 104.14) (xy 158.75 104.14)
+			(xy 91.44 102.87) (xy 95.25 102.87)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3850e2b9-52a6-4bae-8782-4a8a75ae270c")
+		(uuid "3f47e3fa-4684-478a-b359-7bd353e0c343")
 	)
 	(wire
 		(pts
-			(xy 95.25 111.76) (xy 120.65 111.76)
+			(xy 113.03 110.49) (xy 120.65 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "3a58a2b8-b11d-4106-a3db-2ad97b019e24")
+		(uuid "406d2efd-e433-46d3-990b-b89cb265d247")
 	)
 	(wire
 		(pts
-			(xy 113.03 96.52) (xy 120.65 96.52)
+			(xy 114.3 100.33) (xy 120.65 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4775b718-9929-4443-b4e7-b57a4645bf76")
+		(uuid "4c37215b-7e90-4b72-97ca-3631f45fd095")
 	)
 	(wire
 		(pts
-			(xy 156.21 87.63) (xy 156.21 96.52)
+			(xy 151.13 105.41) (xy 146.05 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "49434718-5a43-4eae-bf31-3eadf2c4ec3a")
-	)
-	(wire
-		(pts
-			(xy 156.21 109.22) (xy 156.21 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "59105cc3-fb12-4a51-ae6c-564298a34416")
+		(uuid "5d05dfbe-3cd8-46dd-8923-05a68bd774f1")
 	)
 	(wire
 		(pts
@@ -1453,6 +1311,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 102.87) (xy 156.21 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "750db4f5-02c8-4a64-a1be-41dbaa4447d9")
+	)
+	(wire
+		(pts
 			(xy 215.9 78.74) (xy 215.9 81.28)
 		)
 		(stroke
@@ -1463,43 +1331,23 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 107.95) (xy 120.65 106.68)
+			(xy 146.05 107.95) (xy 156.21 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9314eeb9-b3f7-4f45-aeae-2d473df92bb5")
+		(uuid "b26da192-29d2-42a5-b032-f42b8608acfe")
 	)
 	(wire
 		(pts
-			(xy 120.65 96.52) (xy 120.65 99.06)
+			(xy 111.76 100.33) (xy 114.3 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a977f854-2590-4bde-9f77-8ecc8996509e")
-	)
-	(wire
-		(pts
-			(xy 120.65 91.44) (xy 93.98 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c94bde8d-f968-445a-9b41-daa3dab720da")
-	)
-	(wire
-		(pts
-			(xy 113.03 100.33) (xy 120.65 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ca0f5a47-2b18-480f-9b9f-b43f97303d42")
+		(uuid "d2b40e63-9539-467b-b6df-1b61168cf75f")
 	)
 	(wire
 		(pts
@@ -1513,17 +1361,50 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 107.95) (xy 120.65 107.95)
+			(xy 115.57 105.41) (xy 120.65 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e7d9e499-714f-4bdf-bffc-96e38f7698ac")
+		(uuid "de316eae-4630-441a-8faa-ff72d79a93ce")
 	)
-	(global_label "CLK_IN_B"
+	(wire
+		(pts
+			(xy 95.25 102.87) (xy 120.65 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdb4d695-67ed-41fd-a693-d5bd8e15764f")
+	)
+	(global_label "CLK_IN_D"
 		(shape output)
-		(at 113.03 104.14 180)
+		(at 156.21 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 181 93 255 1)
+			)
+			(justify left)
+		)
+		(uuid "145370c5-7acb-45ca-aa15-62825a02db1c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.9038 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CLK_IN_A"
+		(shape output)
+		(at 115.57 105.41 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1532,9 +1413,55 @@
 			)
 			(justify right)
 		)
-		(uuid "4182939b-47c0-443a-9420-7235b2b0cd9d")
+		(uuid "8ffa0da8-bbbe-4753-81d5-bc7313f7dff3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.3362 104.14 0)
+			(at 104.0576 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CLK_IN_B"
+		(shape output)
+		(at 156.21 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 181 93 255 1)
+			)
+			(justify left)
+		)
+		(uuid "9db555e6-1c69-45de-b79d-941d97375082")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.9038 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CLK_REF"
+		(shape input)
+		(at 111.76 100.33 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 177 126 1)
+			)
+			(justify right)
+		)
+		(uuid "aa78bb31-5b39-4646-b4fb-448487f2ea13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 100.7315 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1546,41 +1473,18 @@
 	)
 	(global_label "CLK_IN_C"
 		(shape output)
-		(at 113.03 100.33 180)
+		(at 156.21 102.87 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(color 181 93 255 1)
 			)
-			(justify right)
-		)
-		(uuid "918ccf47-08dd-4254-95f2-fa36297492b4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.3362 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CLK_REF"
-		(shape input)
-		(at 158.75 109.22 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 177 126 1)
-			)
 			(justify left)
 		)
-		(uuid "a77fa9a8-b8b8-4d6d-b617-acbb4b2045d5")
+		(uuid "b846e303-ddc0-4b6e-8fdf-540347818e6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 169.7785 109.22 0)
+			(at 167.9038 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1592,40 +1496,17 @@
 	)
 	(global_label "GPIO_25_CLK_EN"
 		(shape input)
-		(at 158.75 104.14 0)
+		(at 91.44 102.87 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "af492a40-8c67-407e-a937-226afb102770")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.5799 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CLK_IN_D"
-		(shape output)
-		(at 113.03 96.52 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 181 93 255 1)
 			)
 			(justify right)
 		)
-		(uuid "d8750d38-65d4-4ae1-927a-16ced37e1bec")
+		(uuid "de4edf6c-de1c-4d79-a32f-3875ce2bf844")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.3362 96.52 0)
+			(at 72.6101 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1648,29 +1529,6 @@
 		(uuid "ed44db40-6ab7-43be-9ee9-77b1f432d598")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 180.5601 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CLK_IN_A"
-		(shape output)
-		(at 113.03 107.95 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 181 93 255 1)
-			)
-			(justify right)
-		)
-		(uuid "f9bc8443-8dd1-4b38-8135-c0e52b9bec36")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.5176 107.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1750,6 +1608,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 151.13 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0d7205ec-f74d-48cf-9851-aa8c70c25856")
+		(property "Reference" "#PWR017"
+			(at 151.13 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 151.13 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 151.13 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "25706049-1bc5-407d-9590-93a00af75735")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/a869781f-b6c8-4c59-9eba-b18edf7e3ee1"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 215.9 113.03 0)
 		(unit 1)
@@ -1816,7 +1740,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 91.44 0)
+		(at 113.03 110.49 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1824,7 +1748,7 @@
 		(dnp no)
 		(uuid "368bb019-4a2b-4321-8e70-59b271f36544")
 		(property "Reference" "#PWR0156"
-			(at 93.98 97.79 0)
+			(at 113.03 116.84 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1833,7 +1757,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.98 90.17 0)
+			(at 113.03 109.22 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1841,7 +1765,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 91.44 0)
+			(at 113.03 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1850,7 +1774,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 91.44 0)
+			(at 113.03 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1859,7 +1783,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 91.44 0)
+			(at 113.03 110.49 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1957,7 +1881,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 156.21 87.63 0)
+		(at 95.25 86.36 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1966,7 +1890,7 @@
 		(fields_autoplaced yes)
 		(uuid "8ed018a4-062a-4096-bcbb-c1ab3d218e1f")
 		(property "Reference" "#PWR0158"
-			(at 156.21 91.44 0)
+			(at 95.25 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1975,7 +1899,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 156.21 82.55 0)
+			(at 95.25 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1983,7 +1907,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 156.21 87.63 0)
+			(at 95.25 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1992,7 +1916,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 87.63 0)
+			(at 95.25 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2001,7 +1925,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 156.21 87.63 0)
+			(at 95.25 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2023,7 +1947,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 156.21 100.33 0)
+		(at 95.25 99.06 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2032,7 +1956,7 @@
 		(fields_autoplaced yes)
 		(uuid "96289bbe-b849-4158-8039-ab8b3ffddb75")
 		(property "Reference" "R109"
-			(at 158.75 99.0599 0)
+			(at 97.79 97.7899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2041,7 +1965,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 158.75 101.5999 0)
+			(at 97.79 100.3299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2050,7 +1974,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 157.226 100.584 90)
+			(at 96.266 99.314 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2059,7 +1983,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 156.21 100.33 0)
+			(at 95.25 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2068,7 +1992,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 156.21 100.33 0)
+			(at 95.25 99.06 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2262,240 +2186,6 @@
 		)
 	)
 	(symbol
-		(lib_id "SparkFun-PowerSymbol:3.3V")
-		(at 95.25 111.76 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b64b7639-2516-4b0b-ad4b-5c58e79d2d47")
-		(property "Reference" "#PWR0157"
-			(at 95.25 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "3.3V"
-			(at 95.25 107.95 0)
-			(do_not_autoplace yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 95.25 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 95.25 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"3.3V\""
-			(at 95.25 118.11 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a6b6695c-9d32-46d8-bb78-cf6c23bc89e2")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/a869781f-b6c8-4c59-9eba-b18edf7e3ee1"
-					(reference "#PWR0157")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "CDCV304PWR:CDCV304PWR")
-		(at 138.43 101.6 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc6728f6-0aab-464c-a20e-2ee29c301c6d")
-		(property "Reference" "U15"
-			(at 138.43 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CDCV304PWR"
-			(at 138.43 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "CDCV304PWR:SOP65P640X120-8N"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MF" "Texas Instruments"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Description_1" "General purpose and PCI-X 1:4 LVCMOS clock buffer"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Package" "TSSOP-8 Texas Instruments"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Price" "None"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/CDCV304PWR/Texas+Instruments/view-part/?ref=snap"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MP" "CDCV304PWR"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Check_prices" "https://www.snapeda.com/parts/CDCV304PWR/Texas+Instruments/view-part/?ref=eda"
-			(at 138.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3eb0d55c-8b5f-413c-b4a0-c0888b29b726")
-		)
-		(pin "3"
-			(uuid "51a09e83-e4f0-4b19-8757-3198f32eb7ab")
-		)
-		(pin "6"
-			(uuid "5cad79df-b3c1-4d2c-82b5-4c2a4afd6088")
-		)
-		(pin "4"
-			(uuid "3e22cbcc-4ff2-4a95-b771-8f0483c5abbc")
-		)
-		(pin "5"
-			(uuid "bd37af02-f387-4f3b-bce1-f2ed2929e962")
-		)
-		(pin "7"
-			(uuid "cf4d0617-8a16-4cd5-9697-3996ee3a9ad6")
-		)
-		(pin "2"
-			(uuid "5bf8795b-0ac8-4668-93a1-7496c9543d7f")
-		)
-		(pin "8"
-			(uuid "e4c92c0c-2fc8-4a94-ab56-77cd45fb0cc0")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/a869781f-b6c8-4c59-9eba-b18edf7e3ee1"
-					(reference "U15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 205.74 104.14 270)
 		(unit 1)
@@ -2563,8 +2253,139 @@
 		)
 	)
 	(symbol
+		(lib_id "EasyEDA_Lib:CDCV304PWR")
+		(at 133.35 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f5512663-5fa4-4c99-8960-62aaa7dc40d6")
+		(property "Reference" "U16"
+			(at 133.35 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CDCV304PWR"
+			(at 133.35 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:TSSOP-8_L4.4-W3.0-P0.65-LS6.4-BL"
+			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/cn/lit/ds/symlink/cdcv304.pdf"
+			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Output Frequency(Max):200MHz Number of Inputs:1 Number of outputs:4 Voltage - Supply:2.3V~3.6V Voltage - Supply:2.3V~3.6V Output Skew:- Operating Temperature:-40°C~+85°C Operating Temperature:-40°C~+85°C Features:Output enable/shutdown"
+			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "CDCV304PWR"
+			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "TI(德州仪器)"
+			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C105237"
+			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "200 MHz 通用时钟缓冲器，符合PCI-X规范"
+			(at 133.35 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d89cb2f0-3f9c-4c09-bb7a-334f49380fe3")
+		)
+		(pin "2"
+			(uuid "c88e6741-dc08-417d-9c7d-55d4cdf53ce4")
+		)
+		(pin "4"
+			(uuid "25f6aa1f-54e2-4fe4-8c89-71cd458609e6")
+		)
+		(pin "8"
+			(uuid "9dfc3f50-bb88-46fa-bfc2-601916fec146")
+		)
+		(pin "7"
+			(uuid "30088f20-443b-4b54-af98-2c0c486535cf")
+		)
+		(pin "6"
+			(uuid "6534a9f0-de90-453f-a325-8559fa389ba8")
+		)
+		(pin "3"
+			(uuid "5191aea5-ccab-4471-a553-9ddf59624e0f")
+		)
+		(pin "5"
+			(uuid "c77dc4af-3b81-4222-877b-83dc96e79e73")
+		)
+		(instances
+			(project ""
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/a869781f-b6c8-4c59-9eba-b18edf7e3ee1"
+					(reference "U16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 156.21 109.22 180)
+		(at 114.3 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2572,7 +2393,7 @@
 		(dnp no)
 		(uuid "fd010f73-c105-45d2-ab26-7a452439480c")
 		(property "Reference" "TP15"
-			(at 158.75 114.3 0)
+			(at 111.76 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2581,7 +2402,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 153.67 111.2521 0)
+			(at 116.84 98.2979 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2590,8 +2411,8 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
-			(at 151.13 109.22 0)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 119.38 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2600,7 +2421,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 151.13 109.22 0)
+			(at 119.38 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2609,7 +2430,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 156.21 109.22 0)
+			(at 114.3 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)

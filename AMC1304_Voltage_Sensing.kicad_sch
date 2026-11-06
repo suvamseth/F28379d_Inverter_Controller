@@ -923,7 +923,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "EasyEDA_Lib:BAV199_C699080"
+		(symbol "EasyEDA_Lib:SLCESD3V3D3"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -943,7 +943,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(property "Footprint" "EasyEDA_Lib:SOD-323_L1.7-W1.3-LS2.6-BI"
 				(at 0 0 0)
 				(effects
 					(font
@@ -952,7 +952,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://item.szlcsc.com/datasheet/BAV199/733772.html"
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/SLCESD3V3D3/3404348.html"
 				(at 0 0 0)
 				(effects
 					(font
@@ -961,7 +961,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Diode Configuration:1 Pair Series Connection Pd - Power Dissipation:250mW Current - Rectified:215mA Voltage - DC Reverse(Vr):100V Voltage - Forward(Vf@If):1.25V@150mA Non-Repetitive Peak Forward Surge Current:4A Reverse Leakage Current (Ir):5nA@75V Revers"
+			(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):3.3V Clamping Voltage:18V Peak Pulse Power Dissipation (Ppp):500W@8/20us Voltage - Breakdown:6V Reverse Leakage Current (Ir):1uA Number of Channels:Single-channel Operating Temperature:-55°C~+150°C Ope"
 				(at 0 0 0)
 				(effects
 					(font
@@ -970,7 +970,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "BAV199"
+			(property "Manufacturer Part" "SLCESD3V3D3"
 				(at 0 0 0)
 				(effects
 					(font
@@ -979,7 +979,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "YANGJIE(扬杰)"
+			(property "Manufacturer" "Slkor(萨科微)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -988,7 +988,7 @@
 					(hide yes)
 				)
 			)
-			(property "Supplier Part" "C699080"
+			(property "Supplier Part" "C2980829"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1006,7 +1006,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC Part Name" "100V 215mA"
+			(property "LCSC Part Name" "双向ESD 3.3V截止"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1015,14 +1015,14 @@
 					(hide yes)
 				)
 			)
-			(symbol "BAV199_C699080_1_0"
+			(symbol "SLCESD3V3D3_1_0"
 				(polyline
 					(pts
-						(xy -5.08 0) (xy -3.81 0)
+						(xy -2.54 1.27) (xy 0 0) (xy -2.54 -1.27) (xy -2.54 1.27)
 					)
 					(stroke
-						(width 0)
-						(type default)
+						(width 0.254)
+						(type solid)
 					)
 					(fill
 						(type none)
@@ -1030,11 +1030,11 @@
 				)
 				(polyline
 					(pts
-						(xy -3.81 1.778) (xy -1.27 0) (xy -1.27 0) (xy -3.81 -1.778) (xy -3.81 -1.778) (xy -3.81 1.778)
+						(xy -0.508 2.032) (xy -0.508 2.032) (xy 0 1.524) (xy 0 -1.524) (xy 0.254 -1.778) (xy 0.508 -2.032)
 					)
 					(stroke
-						(width 0)
-						(type default)
+						(width 0.254)
+						(type solid)
 					)
 					(fill
 						(type none)
@@ -1042,90 +1042,18 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 1.778) (xy -1.27 -1.778)
+						(xy 2.54 1.27) (xy 0 0) (xy 2.54 -1.27) (xy 2.54 1.27)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.778) (xy 3.81 0) (xy 3.81 0) (xy 1.27 -1.778) (xy 1.27 -1.778) (xy 1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 1.778) (xy 3.81 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
+						(width 0.254)
+						(type solid)
 					)
 					(fill
 						(type none)
 					)
 				)
 				(pin unspecified line
-					(at -7.62 0 0)
+					(at -5.08 0 0)
 					(length 2.54)
 					(name "1"
 						(effects
@@ -1143,25 +1071,7 @@
 					)
 				)
 				(pin unspecified line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "3"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.0254 0.0254)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 7.62 0 180)
+					(at 5.08 0 180)
 					(length 2.54)
 					(name "2"
 						(effects
@@ -1843,6 +1753,12 @@
 		)
 	)
 	(junction
+		(at 185.42 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03180494-1fbd-497d-b269-546459346f91")
+	)
+	(junction
 		(at 46.99 186.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1871,12 +1787,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "34b26c44-f803-4289-8af8-c8fc6e8bfadc")
-	)
-	(junction
-		(at 175.26 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3d22e2ec-5000-42f7-832a-3a747eb543b8")
 	)
 	(junction
 		(at 119.38 97.79)
@@ -1919,6 +1829,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60819343-d788-4fbb-87e1-0d7edef14922")
+	)
+	(junction
+		(at 248.92 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6251982b-16f7-469e-b462-ae9ff5c500f7")
 	)
 	(junction
 		(at 114.3 68.58)
@@ -2017,6 +1933,12 @@
 		(uuid "aa3c63e7-d785-471b-9e86-5c789862d47e")
 	)
 	(junction
+		(at 184.15 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad4726ae-22b2-4141-aa3c-362a48650a76")
+	)
+	(junction
 		(at 30.48 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2065,12 +1987,6 @@
 		(uuid "bc691d7f-0a31-4f6c-af90-af222600e882")
 	)
 	(junction
-		(at 259.08 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd5d08ca-c0e3-4f56-99fd-5aac8385e40a")
-	)
-	(junction
 		(at 58.42 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2089,16 +2005,16 @@
 		(uuid "c9e4bfa7-8279-489e-be31-04d85ea0c071")
 	)
 	(junction
+		(at 184.15 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cbe64b27-0de8-43f1-b730-0af97ddbb2f7")
+	)
+	(junction
 		(at 68.58 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ccd71dde-6272-47f0-bbb1-69a4338990ef")
-	)
-	(junction
-		(at 175.26 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cdc45fe6-61fb-4ea1-8f43-4cf4730373b6")
 	)
 	(junction
 		(at 22.86 96.52)
@@ -2123,12 +2039,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f3cd08fe-d727-474d-9e63-6048d5e363f3")
-	)
-	(junction
-		(at 176.53 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f503596d-a1ec-4906-8ef2-a81c289307c0")
 	)
 	(junction
 		(at 120.65 160.02)
@@ -2175,6 +2085,16 @@
 			(type default)
 		)
 		(uuid "02c20529-9f03-4b9e-8624-aba5c7b039b4")
+	)
+	(wire
+		(pts
+			(xy 184.15 156.21) (xy 185.42 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0361bda4-0311-48d7-a902-6fccc91ec6df")
 	)
 	(wire
 		(pts
@@ -2245,6 +2165,16 @@
 			(type default)
 		)
 		(uuid "08c1c8ff-540c-41a0-85d8-aa83d7658e9e")
+	)
+	(wire
+		(pts
+			(xy 185.42 146.05) (xy 185.42 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08ee445b-ecb5-4122-82dc-190ebbf2f860")
 	)
 	(wire
 		(pts
@@ -2325,6 +2255,16 @@
 			(type default)
 		)
 		(uuid "1150a1f0-d980-4f7c-943b-4f387a35bb73")
+	)
+	(wire
+		(pts
+			(xy 185.42 156.21) (xy 187.96 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11aaa411-de19-4ee2-a027-7a8054692832")
 	)
 	(wire
 		(pts
@@ -2438,6 +2378,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 148.59) (xy 95.25 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24c5c270-53da-4fd3-b830-2319c88b5987")
+	)
+	(wire
+		(pts
 			(xy 114.3 40.64) (xy 114.3 58.42)
 		)
 		(stroke
@@ -2488,6 +2438,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 36.83) (xy 184.15 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c7f52d3-79c7-4a50-bb4a-755c4d368edc")
+	)
+	(wire
+		(pts
 			(xy 93.98 91.44) (xy 85.09 91.44)
 		)
 		(stroke
@@ -2515,6 +2475,16 @@
 			(type default)
 		)
 		(uuid "3195ba99-e83f-4fab-ac1d-fc101fc1a9d5")
+	)
+	(wire
+		(pts
+			(xy 248.92 147.32) (xy 248.92 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "349d840d-d9fa-4aef-a0c8-97ad1a02d258")
 	)
 	(wire
 		(pts
@@ -2555,6 +2525,16 @@
 			(type default)
 		)
 		(uuid "39270dee-a95c-4870-b00a-06b4d77789b1")
+	)
+	(wire
+		(pts
+			(xy 187.96 26.67) (xy 184.15 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bc9ac86-6bb7-4366-a915-6c7c532e037a")
 	)
 	(wire
 		(pts
@@ -2635,6 +2615,16 @@
 			(type default)
 		)
 		(uuid "4559fe36-47ec-459f-b321-5fad0cc7c4dd")
+	)
+	(wire
+		(pts
+			(xy 256.54 142.24) (xy 256.54 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4590cad1-d11b-4c54-9d62-0cdd7f37ad85")
 	)
 	(wire
 		(pts
@@ -2728,6 +2718,26 @@
 	)
 	(wire
 		(pts
+			(xy 256.54 147.32) (xy 248.92 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dfc73d2-a919-4109-9236-006818227f0d")
+	)
+	(wire
+		(pts
+			(xy 184.15 93.98) (xy 186.69 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ff45277-fcc8-4a96-9de6-8bb2c9151532")
+	)
+	(wire
+		(pts
 			(xy 22.86 30.48) (xy 30.48 30.48)
 		)
 		(stroke
@@ -2778,7 +2788,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 88.9) (xy 175.26 83.82)
+			(xy 175.26 77.47) (xy 175.26 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2815,16 +2825,6 @@
 			(type default)
 		)
 		(uuid "5c3919e9-6afb-434d-aa47-9a7d03f790a3")
-	)
-	(wire
-		(pts
-			(xy 248.92 128.27) (xy 248.92 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d1ec504-dcb5-4124-bda2-a709c13dda6c")
 	)
 	(wire
 		(pts
@@ -2878,16 +2878,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 31.75) (xy 175.26 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "612fe269-4307-47af-9551-16f51a899d73")
-	)
-	(wire
-		(pts
 			(xy 22.86 86.36) (xy 22.86 96.52)
 		)
 		(stroke
@@ -2895,6 +2885,16 @@
 			(type default)
 		)
 		(uuid "6328ed54-57a7-483d-babf-b882c2b7d3e1")
+	)
+	(wire
+		(pts
+			(xy 93.98 104.14) (xy 91.44 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65596a19-c412-44b7-ae63-a7f348613c57")
 	)
 	(wire
 		(pts
@@ -2955,6 +2955,16 @@
 			(type default)
 		)
 		(uuid "66c9d5a8-594c-47f6-9c40-330b01c44d99")
+	)
+	(wire
+		(pts
+			(xy 186.69 146.05) (xy 185.42 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66f9fe4f-02be-4cce-83ab-b4b0795811f5")
 	)
 	(wire
 		(pts
@@ -3088,6 +3098,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 104.14) (xy 91.44 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71a6ab3a-02e5-4071-81b5-d458149f3eb4")
+	)
+	(wire
+		(pts
 			(xy 114.3 125.73) (xy 114.3 127)
 		)
 		(stroke
@@ -3098,16 +3118,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 83.82) (xy 175.26 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72f2aad7-0742-4044-8609-40207883dc16")
-	)
-	(wire
-		(pts
 			(xy 236.22 38.1) (xy 238.76 38.1)
 		)
 		(stroke
@@ -3115,6 +3125,16 @@
 			(type default)
 		)
 		(uuid "74bc213b-3bfb-47da-bd03-ef64effbacc3")
+	)
+	(wire
+		(pts
+			(xy 259.08 142.24) (xy 256.54 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7501c367-d0c9-4889-b0c2-1d7dff462692")
 	)
 	(wire
 		(pts
@@ -3158,6 +3178,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 52.07) (xy 91.44 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c9dafde-4cbe-49aa-85d6-b22054cb5c02")
+	)
+	(wire
+		(pts
 			(xy 95.25 161.29) (xy 95.25 166.37)
 		)
 		(stroke
@@ -3175,6 +3205,16 @@
 			(type default)
 		)
 		(uuid "7ebf6186-4ef6-469d-82d7-fa2587f1fd43")
+	)
+	(wire
+		(pts
+			(xy 91.44 86.36) (xy 93.98 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8e2b47-aa60-4018-a799-ba9f29865407")
 	)
 	(wire
 		(pts
@@ -3248,6 +3288,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 24.13) (xy 91.44 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "865f5805-90a4-407a-9337-3b64d5a027be")
+	)
+	(wire
+		(pts
 			(xy 228.6 50.8) (xy 215.9 50.8)
 		)
 		(stroke
@@ -3318,6 +3368,26 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 46.99) (xy 93.98 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ce96b79-c389-4906-a0b0-b09a6c941691")
+	)
+	(wire
+		(pts
+			(xy 182.88 93.98) (xy 184.15 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e25d1e0-028f-448a-a5c1-d9d561100093")
+	)
+	(wire
+		(pts
 			(xy 116.84 123.19) (xy 116.84 125.73)
 		)
 		(stroke
@@ -3348,6 +3418,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 166.37) (xy 95.25 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92803d1b-2128-41e6-bb03-36fc3b501e48")
+	)
+	(wire
+		(pts
 			(xy 30.48 149.86) (xy 31.75 149.86)
 		)
 		(stroke
@@ -3365,6 +3445,16 @@
 			(type default)
 		)
 		(uuid "9383e42e-4255-40cd-a686-5e70558bc93b")
+	)
+	(wire
+		(pts
+			(xy 184.15 26.67) (xy 184.15 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93bbfc82-ca49-4a8c-aba9-048fd0d32c1b")
 	)
 	(wire
 		(pts
@@ -3398,13 +3488,23 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 26.67) (xy 175.26 20.32)
+			(xy 175.26 20.32) (xy 175.26 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "95fc4463-8f8c-4dc4-834c-b14ad4037268")
+	)
+	(wire
+		(pts
+			(xy 91.44 81.28) (xy 91.44 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98bed5f1-d5b0-41e0-8d02-905a7dcc648c")
 	)
 	(wire
 		(pts
@@ -3445,6 +3545,16 @@
 			(type default)
 		)
 		(uuid "9ddf442e-479f-4d81-b8c7-3388d44b4fb8")
+	)
+	(wire
+		(pts
+			(xy 92.71 143.51) (xy 92.71 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e521835-9caf-4a56-83cb-49ee409ebd59")
 	)
 	(wire
 		(pts
@@ -3588,6 +3698,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 85.09) (xy 184.15 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af3ccb22-0aa0-47f3-82aa-e6e97c4b4772")
+	)
+	(wire
+		(pts
 			(xy 95.25 153.67) (xy 86.36 153.67)
 		)
 		(stroke
@@ -3625,6 +3745,16 @@
 			(type default)
 		)
 		(uuid "b77e2b7d-dfbb-40e7-8bcf-c868eb0a47bd")
+	)
+	(wire
+		(pts
+			(xy 189.23 85.09) (xy 184.15 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b825b747-0bf4-467e-9955-c3bcb7aea527")
 	)
 	(wire
 		(pts
@@ -3738,13 +3868,33 @@
 	)
 	(wire
 		(pts
-			(xy 254 139.7) (xy 259.08 139.7)
+			(xy 254 139.7) (xy 265.43 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c82ed48f-e9f4-4aa4-a3a7-bb2563ef7fe6")
+	)
+	(wire
+		(pts
+			(xy 248.92 128.27) (xy 248.92 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c87c53d2-6258-4478-b309-1f61df660df4")
+	)
+	(wire
+		(pts
+			(xy 91.44 29.21) (xy 93.98 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9bc9068-a49d-487c-9360-9a1a627b17d1")
 	)
 	(wire
 		(pts
@@ -3778,7 +3928,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 36.83) (xy 179.07 36.83)
+			(xy 163.83 36.83) (xy 175.26 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3838,7 +3988,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 93.98) (xy 179.07 93.98)
+			(xy 163.83 93.98) (xy 175.26 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3938,7 +4088,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 146.05) (xy 176.53 139.7)
+			(xy 176.53 139.7) (xy 176.53 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3995,16 +4145,6 @@
 			(type default)
 		)
 		(uuid "e435f1d9-14e9-402e-b586-ef142f1f4723")
-	)
-	(wire
-		(pts
-			(xy 259.08 139.7) (xy 265.43 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e44b4190-22f4-472f-ac21-f9663405be13")
 	)
 	(wire
 		(pts
@@ -4138,13 +4278,33 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 156.21) (xy 180.34 156.21)
+			(xy 165.1 156.21) (xy 176.53 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ec9b2929-c7d6-40eb-a398-1d891c6806ab")
+	)
+	(wire
+		(pts
+			(xy 92.71 171.45) (xy 92.71 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece17b48-0cf5-4b5e-ad29-99d75f7163cc")
+	)
+	(wire
+		(pts
+			(xy 184.15 36.83) (xy 186.69 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef633a71-0fa2-4adc-9f66-0c9fa8cee9b0")
 	)
 	(wire
 		(pts
@@ -4215,16 +4375,6 @@
 			(type default)
 		)
 		(uuid "f7c5fa75-3fb5-4602-bd23-061d8672e259")
-	)
-	(wire
-		(pts
-			(xy 176.53 151.13) (xy 176.53 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f87f5f39-0e76-4a39-ad51-18294dea1d38")
 	)
 	(wire
 		(pts
@@ -5444,8 +5594,121 @@
 		)
 	)
 	(symbol
+		(lib_id "EasyEDA_Lib:SLCESD3V3D3")
+		(at 96.52 52.07 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "190fa046-8ae1-41aa-82d8-750b12008e0f")
+		(property "Reference" "D8"
+			(at 96.52 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SLCESD3V3D3"
+			(at 96.52 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOD-323_L1.7-W1.3-LS2.6-BI"
+			(at 96.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/SLCESD3V3D3/3404348.html"
+			(at 96.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):3.3V Clamping Voltage:18V Peak Pulse Power Dissipation (Ppp):500W@8/20us Voltage - Breakdown:6V Reverse Leakage Current (Ir):1uA Number of Channels:Single-channel Operating Temperature:-55°C~+150°C Ope"
+			(at 96.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "SLCESD3V3D3"
+			(at 96.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Slkor(萨科微)"
+			(at 96.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2980829"
+			(at 96.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 96.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "双向ESD 3.3V截止"
+			(at 96.52 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0512f07e-c658-4d00-83fe-d88e5e251279")
+		)
+		(pin "1"
+			(uuid "f8c20521-ca95-42b7-84ad-ae6d5fe3c1ba")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 259.08 139.7 180)
+		(at 259.08 142.24 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5454,7 +5717,7 @@
 		(fields_autoplaced yes)
 		(uuid "197454da-ff7a-48f1-a28c-dfd6d4a64686")
 		(property "Reference" "TP14"
-			(at 260.3501 144.78 90)
+			(at 260.3501 147.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5463,7 +5726,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 257.8101 144.78 90)
+			(at 257.8101 147.32 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5471,8 +5734,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
-			(at 254 139.7 0)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 254 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5481,7 +5744,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 254 139.7 0)
+			(at 254 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5490,7 +5753,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 259.08 139.7 0)
+			(at 259.08 142.24 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5505,124 +5768,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "TP14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EasyEDA_Lib:BAV199_C699080")
-		(at 93.98 109.22 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1a209d24-3182-4e1c-b3b5-2d4504647766")
-		(property "Reference" "D10"
-			(at 93.98 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAV199"
-			(at 93.98 113.03 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 93.98 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAV199/733772.html"
-			(at 93.98 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:1 Pair Series Connection Pd - Power Dissipation:250mW Current - Rectified:215mA Voltage - DC Reverse(Vr):100V Voltage - Forward(Vf@If):1.25V@150mA Non-Repetitive Peak Forward Surge Current:4A Reverse Leakage Current (Ir):5nA@75V Revers"
-			(at 93.98 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAV199"
-			(at 93.98 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YANGJIE(扬杰)"
-			(at 93.98 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C699080"
-			(at 93.98 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 93.98 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "100V 215mA"
-			(at 93.98 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "07e3ec83-24fb-4c96-8e2b-12bd0af70438")
-		)
-		(pin "3"
-			(uuid "842235c5-6d67-45ea-98ff-e7f8949e125f")
-		)
-		(pin "2"
-			(uuid "7ff9652f-cb0f-40ac-8808-e77e3b5bbd37")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -5691,73 +5836,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "H13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VP")
-		(at 86.36 24.13 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1c2852b8-ec71-4cb4-ba90-62cb9fb6d9a3")
-		(property "Reference" "#PWR0110"
-			(at 90.17 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V_3PH"
-			(at 82.55 24.1299 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VP\""
-			(at 86.36 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ef735e80-a45e-47f4-83b6-645cf668a9a6")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -6588,7 +6666,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 176.53 146.05 270)
+		(at 186.69 146.05 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6597,7 +6675,7 @@
 		(fields_autoplaced yes)
 		(uuid "2fa2b46a-e99c-4383-a280-4bdf2c14e2b9")
 		(property "Reference" "TP13"
-			(at 181.61 144.7799 90)
+			(at 191.77 144.7799 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6606,7 +6684,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 181.61 147.3199 90)
+			(at 191.77 147.3199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6614,8 +6692,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
-			(at 176.53 151.13 0)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 186.69 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6624,7 +6702,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 176.53 151.13 0)
+			(at 186.69 151.13 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6633,7 +6711,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 176.53 146.05 0)
+			(at 186.69 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8081,123 +8159,6 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA_Lib:BAV199_C699080")
-		(at 93.98 24.13 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4bd9ab1b-ba84-4dde-aade-99b3562daa64")
-		(property "Reference" "D7"
-			(at 93.98 20.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAV199"
-			(at 93.98 20.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 93.98 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAV199/733772.html"
-			(at 93.98 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:1 Pair Series Connection Pd - Power Dissipation:250mW Current - Rectified:215mA Voltage - DC Reverse(Vr):100V Voltage - Forward(Vf@If):1.25V@150mA Non-Repetitive Peak Forward Surge Current:4A Reverse Leakage Current (Ir):5nA@75V Revers"
-			(at 93.98 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAV199"
-			(at 93.98 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YANGJIE(扬杰)"
-			(at 93.98 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C699080"
-			(at 93.98 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 93.98 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "100V 215mA"
-			(at 93.98 24.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "45410138-58d1-4a72-bc0d-83ef8b8b84fc")
-		)
-		(pin "3"
-			(uuid "4450bc4f-e9d5-4209-bc52-470bb3210866")
-		)
-		(pin "2"
-			(uuid "3893ca34-ffb2-4920-b82d-9540f455ab6d")
-		)
-		(instances
-			(project ""
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 50.8 165.1 90)
 		(unit 1)
@@ -8267,7 +8228,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 175.26 83.82 270)
+		(at 189.23 85.09 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8276,7 +8237,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d4ea298-a49d-4854-86ca-57c74a00f11b")
 		(property "Reference" "TP12"
-			(at 180.34 82.5499 90)
+			(at 194.31 83.8199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8285,7 +8246,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 180.34 85.0899 90)
+			(at 194.31 86.3599 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8293,8 +8254,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
-			(at 175.26 88.9 0)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 189.23 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8303,7 +8264,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 175.26 88.9 0)
+			(at 189.23 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8312,7 +8273,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 175.26 83.82 0)
+			(at 189.23 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8462,123 +8423,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "#PWR0135")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EasyEDA_Lib:BAV199_C699080")
-		(at 95.25 143.51 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5232e36a-85b5-4cfe-867c-85743ee39ab5")
-		(property "Reference" "D11"
-			(at 95.25 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAV199"
-			(at 95.25 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 95.25 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAV199/733772.html"
-			(at 95.25 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:1 Pair Series Connection Pd - Power Dissipation:250mW Current - Rectified:215mA Voltage - DC Reverse(Vr):100V Voltage - Forward(Vf@If):1.25V@150mA Non-Repetitive Peak Forward Surge Current:4A Reverse Leakage Current (Ir):5nA@75V Revers"
-			(at 95.25 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAV199"
-			(at 95.25 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YANGJIE(扬杰)"
-			(at 95.25 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C699080"
-			(at 95.25 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 95.25 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "100V 215mA"
-			(at 95.25 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5b585b62-d0d0-49dc-be52-7feb3f745876")
-		)
-		(pin "3"
-			(uuid "2df20e42-bc31-45e4-9c6b-cf9255f92034")
-		)
-		(pin "2"
-			(uuid "e34064a1-1fe6-4024-b7c8-a40e56d4db8d")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -9344,7 +9188,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 182.88 36.83 90)
+		(at 179.07 36.83 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9352,7 +9196,7 @@
 		(dnp no)
 		(uuid "668c40ea-04f6-4baa-b881-b7a0f13ffc23")
 		(property "Reference" "R100"
-			(at 182.88 31.75 90)
+			(at 179.07 31.75 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9360,7 +9204,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 182.88 34.29 90)
+			(at 179.07 34.29 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9368,7 +9212,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 183.134 35.814 90)
+			(at 179.324 35.814 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9377,7 +9221,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 182.88 36.83 0)
+			(at 179.07 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9386,7 +9230,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 182.88 36.83 0)
+			(at 179.07 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9404,6 +9248,119 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "R100")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:SLCESD3V3D3")
+		(at 97.79 171.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66d2d916-1441-47cf-a4a0-16a93df522a1")
+		(property "Reference" "D12"
+			(at 97.79 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SLCESD3V3D3"
+			(at 97.79 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOD-323_L1.7-W1.3-LS2.6-BI"
+			(at 97.79 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/SLCESD3V3D3/3404348.html"
+			(at 97.79 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):3.3V Clamping Voltage:18V Peak Pulse Power Dissipation (Ppp):500W@8/20us Voltage - Breakdown:6V Reverse Leakage Current (Ir):1uA Number of Channels:Single-channel Operating Temperature:-55°C~+150°C Ope"
+			(at 97.79 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "SLCESD3V3D3"
+			(at 97.79 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Slkor(萨科微)"
+			(at 97.79 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2980829"
+			(at 97.79 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 97.79 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "双向ESD 3.3V截止"
+			(at 97.79 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "fb0d13c9-1ddc-4efd-8e95-aa0137a550ea")
+		)
+		(pin "1"
+			(uuid "3c9ba160-f2c0-48af-b81f-eea806b2a98f")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -9851,7 +9808,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 184.15 156.21 90)
+		(at 180.34 156.21 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9859,7 +9816,7 @@
 		(dnp no)
 		(uuid "6ee40647-257b-403e-9231-c9ab37962035")
 		(property "Reference" "R102"
-			(at 184.15 151.13 90)
+			(at 180.34 151.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9867,7 +9824,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 184.15 153.67 90)
+			(at 180.34 153.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9875,7 +9832,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 184.404 155.194 90)
+			(at 180.594 155.194 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9884,7 +9841,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 184.15 156.21 0)
+			(at 180.34 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9893,7 +9850,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 184.15 156.21 0)
+			(at 180.34 156.21 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10049,73 +10006,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "C63")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VP")
-		(at 86.36 109.22 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7c8c6210-89b6-492c-ae1a-ca782d8ef50c")
-		(property "Reference" "#PWR0113"
-			(at 90.17 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V_3PH"
-			(at 82.55 109.2199 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VP\""
-			(at 86.36 109.22 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c8157a2c-9cee-4854-bffa-219655b32347")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -10323,7 +10213,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 175.26 26.67 270)
+		(at 187.96 26.67 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10332,7 +10222,7 @@
 		(fields_autoplaced yes)
 		(uuid "8467e5e4-f896-4c80-bcfd-f0a53fd7cc70")
 		(property "Reference" "TP11"
-			(at 180.34 25.3999 90)
+			(at 193.04 25.3999 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10341,7 +10231,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 180.34 27.9399 90)
+			(at 193.04 27.9399 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10349,8 +10239,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm"
-			(at 175.26 31.75 0)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature"
+			(at 187.96 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10359,7 +10249,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 175.26 31.75 0)
+			(at 187.96 31.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10368,7 +10258,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 175.26 26.67 0)
+			(at 187.96 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10866,73 +10756,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VP")
-		(at 87.63 171.45 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8b7c2a6c-d98a-4548-9af3-5c9f452a11f2")
-		(property "Reference" "#PWR0115"
-			(at 91.44 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V_3PH"
-			(at 83.82 171.4499 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VP\""
-			(at 87.63 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "09e4d2b4-ca3e-49ae-8048-84775785adf1")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 20.32 96.52 90)
 		(unit 1)
@@ -11277,7 +11100,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 248.92 147.32 0)
+		(at 248.92 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11285,7 +11108,7 @@
 		(dnp no)
 		(uuid "95de8133-fbd8-4ef3-8f80-9c4a2e0dd2d6")
 		(property "Reference" "R106"
-			(at 254 147.32 90)
+			(at 254 143.51 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11293,7 +11116,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 251.46 147.32 90)
+			(at 251.46 143.51 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11301,7 +11124,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 249.936 147.574 90)
+			(at 249.936 143.764 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11310,7 +11133,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 248.92 147.32 0)
+			(at 248.92 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11319,7 +11142,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 248.92 147.32 0)
+			(at 248.92 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11537,6 +11360,119 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "C64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:SLCESD3V3D3")
+		(at 96.52 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9ba128d1-8ade-42b5-8fd0-204ccec3b7d4")
+		(property "Reference" "D10"
+			(at 96.52 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SLCESD3V3D3"
+			(at 96.52 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOD-323_L1.7-W1.3-LS2.6-BI"
+			(at 96.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/SLCESD3V3D3/3404348.html"
+			(at 96.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):3.3V Clamping Voltage:18V Peak Pulse Power Dissipation (Ppp):500W@8/20us Voltage - Breakdown:6V Reverse Leakage Current (Ir):1uA Number of Channels:Single-channel Operating Temperature:-55°C~+150°C Ope"
+			(at 96.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "SLCESD3V3D3"
+			(at 96.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Slkor(萨科微)"
+			(at 96.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2980829"
+			(at 96.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 96.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "双向ESD 3.3V截止"
+			(at 96.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d4c06bf9-4d69-4011-af24-79aa3aa69f9a")
+		)
+		(pin "1"
+			(uuid "84086f57-eab2-41d1-bafb-d955a5266067")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -11924,17 +11860,24 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VP")
-		(at 86.36 81.28 90)
+		(lib_id "EasyEDA_Lib:SLCESD3V3D3")
+		(at 97.79 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ada3a551-bd74-46f2-a6a8-8de0a1441bdf")
-		(property "Reference" "#PWR0112"
-			(at 90.17 81.28 0)
+		(uuid "aea60425-166a-4970-b1c7-a830d96f9623")
+		(property "Reference" "D11"
+			(at 97.79 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SLCESD3V3D3"
+			(at 97.79 138.43 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11942,17 +11885,8 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "+5V_3PH"
-			(at 82.55 81.2799 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 81.28 0)
+		(property "Footprint" "EasyEDA_Lib:SOD-323_L1.7-W1.3-LS2.6-BI"
+			(at 97.79 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11960,8 +11894,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
-			(at 86.36 81.28 0)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/SLCESD3V3D3/3404348.html"
+			(at 97.79 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11969,22 +11903,70 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5VP\""
-			(at 86.36 81.28 0)
+		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):3.3V Clamping Voltage:18V Peak Pulse Power Dissipation (Ppp):500W@8/20us Voltage - Breakdown:6V Reverse Leakage Current (Ir):1uA Number of Channels:Single-channel Operating Temperature:-55°C~+150°C Ope"
+			(at 97.79 143.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
+		)
+		(property "Manufacturer Part" "SLCESD3V3D3"
+			(at 97.79 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Slkor(萨科微)"
+			(at 97.79 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2980829"
+			(at 97.79 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 97.79 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "双向ESD 3.3V截止"
+			(at 97.79 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "55819378-046f-4b11-8199-c1053909dcf6")
 		)
 		(pin "1"
-			(uuid "335cdbe1-2a8e-4a46-8578-f01527e3ff51")
+			(uuid "f9e4ba4b-6c54-4b12-9346-247b6b9c336a")
 		)
 		(instances
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0112")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -12350,124 +12332,6 @@
 		)
 	)
 	(symbol
-		(lib_id "EasyEDA_Lib:BAV199_C699080")
-		(at 93.98 52.07 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "be8e69a4-fa45-4d56-abc3-35d72af0871c")
-		(property "Reference" "D8"
-			(at 93.98 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAV199"
-			(at 93.98 55.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 93.98 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAV199/733772.html"
-			(at 93.98 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:1 Pair Series Connection Pd - Power Dissipation:250mW Current - Rectified:215mA Voltage - DC Reverse(Vr):100V Voltage - Forward(Vf@If):1.25V@150mA Non-Repetitive Peak Forward Surge Current:4A Reverse Leakage Current (Ir):5nA@75V Revers"
-			(at 93.98 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAV199"
-			(at 93.98 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YANGJIE(扬杰)"
-			(at 93.98 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C699080"
-			(at 93.98 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 93.98 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "100V 215mA"
-			(at 93.98 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "44ffb6b4-0f16-4ea7-8d71-1ade3066aff3")
-		)
-		(pin "3"
-			(uuid "8e8d7fdb-8676-4878-8c52-49878b3cf067")
-		)
-		(pin "2"
-			(uuid "e3976d2d-d84e-4493-9899-8a59e28eadfc")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 57.15 95.25 0)
 		(unit 1)
@@ -12798,6 +12662,119 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "#PWR0117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "EasyEDA_Lib:SLCESD3V3D3")
+		(at 96.52 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c880eb42-08c3-4847-a207-a8002d6daeae")
+		(property "Reference" "D9"
+			(at 96.52 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SLCESD3V3D3"
+			(at 96.52 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOD-323_L1.7-W1.3-LS2.6-BI"
+			(at 96.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/SLCESD3V3D3/3404348.html"
+			(at 96.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):3.3V Clamping Voltage:18V Peak Pulse Power Dissipation (Ppp):500W@8/20us Voltage - Breakdown:6V Reverse Leakage Current (Ir):1uA Number of Channels:Single-channel Operating Temperature:-55°C~+150°C Ope"
+			(at 96.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "SLCESD3V3D3"
+			(at 96.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Slkor(萨科微)"
+			(at 96.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2980829"
+			(at 96.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 96.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "双向ESD 3.3V截止"
+			(at 96.52 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6595f66e-480d-448c-9d07-866cb6b93c4e")
+		)
+		(pin "1"
+			(uuid "be806d27-530b-4e62-85aa-3af039cde17b")
+		)
+		(instances
+			(project "F28379d_Motor_Driver"
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -13139,7 +13116,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_US")
-		(at 182.88 93.98 90)
+		(at 179.07 93.98 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13147,7 +13124,7 @@
 		(dnp no)
 		(uuid "d9a170e4-6343-4988-8538-4f569c7b9991")
 		(property "Reference" "R101"
-			(at 182.88 88.9 90)
+			(at 179.07 88.9 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13155,7 +13132,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 182.88 91.44 90)
+			(at 179.07 91.44 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13163,7 +13140,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
-			(at 183.134 92.964 90)
+			(at 179.324 92.964 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13172,7 +13149,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 182.88 93.98 0)
+			(at 179.07 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13181,7 +13158,7 @@
 			)
 		)
 		(property "Description" "Resistor, US symbol"
-			(at 182.88 93.98 0)
+			(at 179.07 93.98 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13410,73 +13387,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5VP")
-		(at 86.36 52.07 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e08db7bf-f2fa-432c-8928-fa13e04c9cba")
-		(property "Reference" "#PWR0111"
-			(at 90.17 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V_3PH"
-			(at 82.55 52.0699 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 86.36 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VP\""
-			(at 86.36 52.07 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "386f7e27-547d-4a09-837a-f6653bb3c8ea")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND2")
 		(at 102.87 171.45 90)
 		(unit 1)
@@ -13538,73 +13448,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "#PWR0121")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5VP")
-		(at 87.63 143.51 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e23ce074-164d-40a1-9372-7d3d9c67d352")
-		(property "Reference" "#PWR0114"
-			(at 91.44 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+5V_3PH"
-			(at 83.82 143.5099 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5VP\""
-			(at 87.63 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f3a1acbf-3cde-46f5-bbaf-9cd0acf6d6a7")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -14054,6 +13897,119 @@
 		)
 	)
 	(symbol
+		(lib_id "EasyEDA_Lib:SLCESD3V3D3")
+		(at 96.52 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ec14775c-2400-4328-b640-44056d3de0f2")
+		(property "Reference" "D7"
+			(at 96.52 20.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SLCESD3V3D3"
+			(at 96.52 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "EasyEDA_Lib:SOD-323_L1.7-W1.3-LS2.6-BI"
+			(at 96.52 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/SLCESD3V3D3/3404348.html"
+			(at 96.52 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):3.3V Clamping Voltage:18V Peak Pulse Power Dissipation (Ppp):500W@8/20us Voltage - Breakdown:6V Reverse Leakage Current (Ir):1uA Number of Channels:Single-channel Operating Temperature:-55°C~+150°C Ope"
+			(at 96.52 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part" "SLCESD3V3D3"
+			(at 96.52 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Slkor(萨科微)"
+			(at 96.52 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part" "C2980829"
+			(at 96.52 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 96.52 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC Part Name" "双向ESD 3.3V截止"
+			(at 96.52 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "34c7d782-64ad-4cfb-9019-4a3b9a4602b0")
+		)
+		(pin "1"
+			(uuid "9081531d-b516-4ff5-b676-c12da202c95b")
+		)
+		(instances
+			(project ""
+				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 34.29 30.48 270)
 		(unit 1)
@@ -14182,123 +14138,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "#PWR0125")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EasyEDA_Lib:BAV199_C699080")
-		(at 93.98 81.28 180)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f19adb1d-60b8-48d0-8940-0d106f00fafc")
-		(property "Reference" "D9"
-			(at 93.98 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAV199"
-			(at 93.98 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 93.98 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAV199/733772.html"
-			(at 93.98 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:1 Pair Series Connection Pd - Power Dissipation:250mW Current - Rectified:215mA Voltage - DC Reverse(Vr):100V Voltage - Forward(Vf@If):1.25V@150mA Non-Repetitive Peak Forward Surge Current:4A Reverse Leakage Current (Ir):5nA@75V Revers"
-			(at 93.98 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAV199"
-			(at 93.98 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YANGJIE(扬杰)"
-			(at 93.98 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C699080"
-			(at 93.98 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 93.98 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "100V 215mA"
-			(at 93.98 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8b826e13-4077-4660-b799-eada01734ce9")
-		)
-		(pin "3"
-			(uuid "949f4e7e-c226-4fca-b0c6-eb548a245816")
-		)
-		(pin "2"
-			(uuid "fa03485d-7604-4025-aef3-7c388f1cbbe9")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -14896,124 +14735,6 @@
 			(project "F28379d_Motor_Driver"
 				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
 					(reference "#PWR0134")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "EasyEDA_Lib:BAV199_C699080")
-		(at 95.25 171.45 0)
-		(mirror y)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ffd1f6c0-9411-481a-a3fb-b213474217bc")
-		(property "Reference" "D12"
-			(at 95.25 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BAV199"
-			(at 95.25 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "EasyEDA_Lib:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
-			(at 95.25 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/BAV199/733772.html"
-			(at 95.25 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Diode Configuration:1 Pair Series Connection Pd - Power Dissipation:250mW Current - Rectified:215mA Voltage - DC Reverse(Vr):100V Voltage - Forward(Vf@If):1.25V@150mA Non-Repetitive Peak Forward Surge Current:4A Reverse Leakage Current (Ir):5nA@75V Revers"
-			(at 95.25 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer Part" "BAV199"
-			(at 95.25 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer" "YANGJIE(扬杰)"
-			(at 95.25 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier Part" "C699080"
-			(at 95.25 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Supplier" "LCSC"
-			(at 95.25 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC Part Name" "100V 215mA"
-			(at 95.25 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e1580ac5-fdb9-4ba6-916f-7324cc688f3b")
-		)
-		(pin "3"
-			(uuid "b7e959cf-1697-44bf-ad8a-e18db92c8b1b")
-		)
-		(pin "2"
-			(uuid "3e778b0c-5e3f-4eab-9dc9-6fe309c05755")
-		)
-		(instances
-			(project "F28379d_Motor_Driver"
-				(path "/4cb6a9b0-32ac-43d3-8749-0027e146d1fa/f65d91aa-f266-4753-9cb1-74e322d39cbd"
-					(reference "D12")
 					(unit 1)
 				)
 			)

@@ -4115,10 +4115,6 @@
 		(uuid "4eca91e2-b087-48f7-960a-c735175d2474")
 	)
 	(no_connect
-		(at 149.86 95.25)
-		(uuid "63613a9e-703e-4a86-8e0f-afbd875d9bb8")
-	)
-	(no_connect
 		(at 205.74 115.57)
 		(uuid "7f9fde7b-6b4f-4004-87f6-782d2aa56f69")
 	)
@@ -4149,10 +4145,6 @@
 	(no_connect
 		(at 106.68 58.42)
 		(uuid "a426fff7-917f-4d66-919a-e1d78d28073a")
-	)
-	(no_connect
-		(at 149.86 55.88)
-		(uuid "a7204e17-1923-4cb2-8046-a995e8259c41")
 	)
 	(no_connect
 		(at 106.68 92.71)
@@ -4189,10 +4181,6 @@
 	(no_connect
 		(at 217.17 95.25)
 		(uuid "d4f6c296-fd81-46cd-9bac-2c5690ea2734")
-	)
-	(no_connect
-		(at 149.86 48.26)
-		(uuid "d92e3ccf-942b-48bb-8b21-ca68fdbad894")
 	)
 	(no_connect
 		(at 106.68 87.63)
@@ -4239,6 +4227,16 @@
 			(type default)
 		)
 		(uuid "168e161e-82f0-40aa-8bce-6c5758feca76")
+	)
+	(wire
+		(pts
+			(xy 149.86 48.26) (xy 151.13 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "185c9b17-1626-4cc4-b757-992a5937aa75")
 	)
 	(wire
 		(pts
@@ -4302,6 +4300,16 @@
 	)
 	(wire
 		(pts
+			(xy 149.86 95.25) (xy 151.13 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f99a1af-e5ad-40b2-88ad-fbfaa0ef3c4f")
+	)
+	(wire
+		(pts
 			(xy 115.57 125.73) (xy 115.57 128.27)
 		)
 		(stroke
@@ -4329,6 +4337,16 @@
 			(type default)
 		)
 		(uuid "4319ae72-e230-4669-8ba0-3398711e4c82")
+	)
+	(wire
+		(pts
+			(xy 149.86 55.88) (xy 151.13 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4344bf56-098d-4bc4-b871-4e15250a1710")
 	)
 	(wire
 		(pts
@@ -4809,6 +4827,29 @@
 			)
 		)
 	)
+	(global_label "I_Meas_Y"
+		(shape input)
+		(at 149.86 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 255 0 1)
+			)
+			(justify left)
+		)
+		(uuid "4b8166f1-a627-4812-9ee8-4c96dfeeb6d3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 161.1909 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "GPIO_29_RS422_EN"
 		(shape input)
 		(at 219.71 33.02 0)
@@ -4945,6 +4986,52 @@
 			)
 		)
 	)
+	(global_label "I_B"
+		(shape output)
+		(at 151.13 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 46 68 255 1)
+			)
+			(justify left)
+		)
+		(uuid "898a2873-b9ab-43d8-b9a2-2300d4fadc87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.9576 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I_Y"
+		(shape output)
+		(at 151.13 48.26 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 245 139 1)
+			)
+			(justify left)
+		)
+		(uuid "8a7d6414-32bc-460c-ab38-c1bc0b5a25af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.7762 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "I_Meas_R"
 		(shape input)
 		(at 149.86 53.34 0)
@@ -5033,29 +5120,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "I_Meas_Y"
-		(shape input)
-		(at 149.86 92.71 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 255 255 0 1)
-			)
-			(justify left)
-		)
-		(uuid "9b7bee1f-d563-4b92-be2c-5d7e998c2490")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 161.1909 92.71 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
@@ -5210,6 +5274,29 @@
 		(uuid "cbf6f866-7f10-4d89-8619-9c21f8bf941d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 239.8099 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I_R"
+		(shape output)
+		(at 151.13 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 255 33 51 1)
+			)
+			(justify left)
+		)
+		(uuid "cc59f4e0-96cd-4f02-8d5d-9fe3183a8285")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 156.9576 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
