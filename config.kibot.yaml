@@ -2,6 +2,7 @@ kibot:
   version: 1
 
 preflight:
+  fill_zones: true
   erc:
     enabled: true
     filters:
@@ -10,9 +11,6 @@ preflight:
         regex: 'Symbol U1'
   drc:
     enabled: true
-    refill_zones: true
-  check_zone_fills: false
-  check_zone_fills: true
 
 outputs:
   - name: 'print_sch'
