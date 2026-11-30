@@ -1,0 +1,55 @@
+kibot:
+  version: 1
+
+preflight:
+  erc:
+    enabled: true
+    filters:
+      - filter: 'Ignore unplaced U1 LaunchPad header units'
+        error: 'missing_power_pin'
+        regex: 'Symbol U1'
+  drc:
+    enabled: true
+    refill_zones: true
+  check_zone_fills: false
+  check_zone_fills: true
+
+outputs:
+  - name: 'print_sch'
+    comment: 'Schematic PDF'
+    type: pdf_sch_print
+    dir: 'Docs'
+
+  - name: 'gerbers'
+    comment: 'Gerber files for fabrication'
+    type: gerber
+    dir: 'Manufacturing/Gerbers'
+    layers: 'all'
+
+  - name: 'drill'
+    comment: 'Excellon drill files'
+    type: excellon
+    dir: 'Manufacturing/Gerbers'
+
+  - name: 'fab_zip'
+    comment: 'Zipped Gerbers and Drill files'
+    type: compress
+    dir: 'Manufacturing'
+    options:
+      files:
+        - from_output: 'gerbers'
+          dest: '/'
+        - from_output: 'drill'
+          dest: '/'
+
+  - name: 'bom_csv'
+    comment: 'Bill of Materials (CSV)'
+    type: bom
+    dir: 'Manufacturing'
+    options:
+      format: CSV
+
+  - name: 'ibom'
+    comment: 'Interactive HTML BOM for assembly'
+    type: ibom
+    dir: 'Docs'

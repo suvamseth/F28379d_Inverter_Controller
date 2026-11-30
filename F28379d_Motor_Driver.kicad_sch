@@ -17,25 +17,23 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "U"
-				(at 42.164 35.052 0)
+			(property "Reference" "U1"
+				(at 41.275 30.48 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Value" "LAUNCHXL-F28379D_custom"
-				(at 28.956 45.974 0)
+				(at 41.275 27.94 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Footprint" "LAUNCHXL-F28379D:MOD_LAUNCHXL-F28379D"
+			(property "Footprint" "LAUNCHXL_F28379D:MOD_LAUNCHXL-F28379D_custom"
 				(at 40.386 42.418 0)
 				(effects
 					(font
@@ -1020,7 +1018,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin bidirectional line
 					(at 54.61 20.32 0)
 					(length 5.08)
 					(name "DAC2"
@@ -1038,7 +1036,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin bidirectional line
 					(at 54.61 17.78 0)
 					(length 5.08)
 					(name "DAC1"
@@ -1200,7 +1198,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin bidirectional line
 					(at 54.61 -19.05 0)
 					(length 5.08)
 					(name "DAC4"
@@ -1218,7 +1216,7 @@
 						)
 					)
 				)
-				(pin output line
+				(pin bidirectional line
 					(at 54.61 -21.59 0)
 					(length 5.08)
 					(name "DAC3"
@@ -4087,6 +4085,10 @@
 		(uuid "13d1a7e6-08b1-4c77-a1fc-1421183fb23b")
 	)
 	(no_connect
+		(at 175.26 85.09)
+		(uuid "18956d22-857d-4c7e-a72b-bd13306a9042")
+	)
+	(no_connect
 		(at 106.68 74.93)
 		(uuid "259c2f35-e443-457a-92e4-3454b97b95e7")
 	)
@@ -4167,12 +4169,20 @@
 		(uuid "b6aa44a2-cb25-43a7-b4dc-01677acc7554")
 	)
 	(no_connect
+		(at 175.26 82.55)
+		(uuid "c2b7db2f-f0e6-4813-8fa4-fce4d9e357ad")
+	)
+	(no_connect
 		(at 149.86 85.09)
 		(uuid "c4a45b30-bf6d-4ca4-8c0d-d6ccdd9f1ece")
 	)
 	(no_connect
 		(at 205.74 120.65)
 		(uuid "c6294939-b898-4e06-af17-d7253f168b65")
+	)
+	(no_connect
+		(at 175.26 80.01)
+		(uuid "caf282c3-bb58-43ab-b730-40288011f87a")
 	)
 	(no_connect
 		(at 217.17 45.72)

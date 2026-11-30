@@ -1,0 +1,35 @@
+name: KiCad CI (KiBot)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '**.kicad_sch'
+      - '**.kicad_pcb'
+      - '**.kicad_pro'
+      - 'config.kibot.yaml'
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build_pcb:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run KiBot (KiCad 9)
+        uses: INTI-CMNB/KiBot@v2_k9
+        with:
+          config: config.kibot.yaml
+          dir: output
+          schema: F28379d_Motor_Driver.kicad_sch
+          board: F28379d_Motor_Driver.kicad_pcb
+
+      - name: Upload Manufacturing & Docs Artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: F28379d_Motor_Driver_Outputs
+          path: output/
