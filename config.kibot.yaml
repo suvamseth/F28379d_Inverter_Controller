@@ -11,6 +11,10 @@ preflight:
         regex: 'Symbol U1'
   drc:
     enabled: true
+    filters:
+      - filter: 'Ignore intentional split zones on voltage sensing'
+        error: 'unconnected_items'
+        regex: '/Voltage Sensing/(R_in|Y_in|B_in)'
 
 outputs:
   - name: 'print_sch'
